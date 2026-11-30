@@ -67,16 +67,23 @@
           <price role="student">0.80</price>
         </meal>
         <meal>
-          <name>Basmatireis</name>
+          <name>Laugenstange</name>
+          <note>Glutenhaltiges Getreide</note>
           <note>jodiertes Salz</note>
           <price role="employee">1.30</price>
           <price role="other">1.80</price>
           <price role="student">0.80</price>
         </meal>
         <meal>
-          <name>Salzkartoffeln</name>
-          <note>geschwefelt</note>
+          <name>Reis</name>
           <note>jodiertes Salz</note>
+          <price role="employee">1.30</price>
+          <price role="other">1.80</price>
+          <price role="student">0.80</price>
+        </meal>
+        <meal>
+          <name>mit Salzkartoffeln</name>
+          <note>geschwefelt</note>
           <price role="employee">1.30</price>
           <price role="other">1.80</price>
           <price role="student">0.80</price>
@@ -498,11 +505,9 @@
     <day date="2026-12-07">
       <category name="Tellergericht">
         <meal>
-          <name>Paprika-Linsen-Suppe [vegan] Teller</name>
-          <note>Sojabohnen und daraus hergestellte Erzeugnisse</note>
+          <name>Weiße Bohneneintopf Teller</name>
+          <note>Sellerie und daraus hergestellte Erzeugnisse</note>
           <note>geschwefelt</note>
-          <note>jodiertes Salz</note>
-          <note>mit Antioxidationsmittel</note>
           <price role="employee">2.60</price>
           <price role="other">3.65</price>
           <price role="student">1.50</price>
@@ -520,11 +525,9 @@
           <price role="student">1.80</price>
         </meal>
         <meal>
-          <name>Paprika-Linsen-Suppe [vegan] Terrine</name>
-          <note>Sojabohnen und daraus hergestellte Erzeugnisse</note>
+          <name>Weiße Bohneneintopf Terrine</name>
+          <note>Sellerie und daraus hergestellte Erzeugnisse</note>
           <note>geschwefelt</note>
-          <note>jodiertes Salz</note>
-          <note>mit Antioxidationsmittel</note>
           <price role="employee">3.75</price>
           <price role="other">5.10</price>
           <price role="student">2.20</price>
@@ -532,14 +535,10 @@
       </category>
       <category name="Komponente 1">
         <meal>
-          <name>Seelachsfilet in Krosspanade mit Kräutersoße</name>
-          <note>Eier und daraus hergestellte Erzeugnisse</note>
+          <name>Gebratenes Seehechtfilet</name>
           <note>Fische und daraus hergestellte Erzeugnisse</note>
           <note>Glutenhaltiges Getreide</note>
-          <note>Milch/Milchzucker (Laktose)</note>
-          <note>Senf und daraus hergestellte Erzeugnisse</note>
           <note>gewachst</note>
-          <note>jodiertes Salz</note>
           <price role="employee">3.35</price>
           <price role="other">4.45</price>
           <price role="student">2.25</price>
@@ -547,8 +546,11 @@
       </category>
       <category name="Komponente 3">
         <meal>
-          <name>Frisch gebackene Hähnchenkeule (9,Gefl) 
- mit Geflügelrahmsauce (9,Gefl,G)</name>
+          <name>Hähnchenbrust gebraten (9,Gefl) 
+ Paprikasoße ungarische Art</name>
+          <note>Milch/Milchzucker (Laktose)</note>
+          <note>jodiertes Salz</note>
+          <note>mit Süßungsmittel</note>
           <price role="employee">3.35</price>
           <price role="other">4.45</price>
           <price role="student">2.25</price>
@@ -556,11 +558,10 @@
       </category>
       <category name="Vegane Komponente 1">
         <meal>
-          <name>1 Broccoli-Nuss-Ecke  
- mit Ajvar-Dip</name>
+          <name>Makkaroni Tomaten Gratin</name>
           <note>Glutenhaltiges Getreide</note>
-          <note>Schalenfrüchte und daraus hergestellte Erzeugnisse (Mandeln, Haselnuss usw.)</note>
-          <note>jodiertes Salz</note>
+          <note>Milch/Milchzucker (Laktose)</note>
+          <note>mit Farbstoff</note>
           <price role="employee">0.00</price>
           <price role="other">0.00</price>
           <price role="student">0.00</price>
@@ -576,10 +577,12 @@
           <price role="student">0.80</price>
         </meal>
         <meal>
-          <name>Vegan.Kürbiskartoffelpüree ( MV)</name>
-          <note>Sojabohnen und daraus hergestellte Erzeugnisse</note>
+          <name>Kartoffelpüree mit Merrettich</name>
+          <note>Milch/Milchzucker (Laktose)</note>
           <note>geschwefelt</note>
           <note>jodiertes Salz</note>
+          <note>mit Antioxidationsmittel</note>
+          <note>mit Süßungsmittel</note>
           <price role="employee">1.30</price>
           <price role="other">1.80</price>
           <price role="student">0.80</price>
@@ -592,10 +595,7 @@
           <price role="student">0.80</price>
         </meal>
         <meal>
-          <name>Spätzle</name>
-          <note>Eier und daraus hergestellte Erzeugnisse</note>
-          <note>Glutenhaltiges Getreide</note>
-          <note>jodiertes Salz</note>
+          <name>Pommes Frites</name>
           <price role="employee">1.60</price>
           <price role="other">2.10</price>
           <price role="student">1.10</price>
@@ -619,7 +619,10 @@
     <day date="2026-12-08">
       <category name="Tellergericht">
         <meal>
-          <name>Vegan:4 Kartoffelpuffer mit Apfelmus</name>
+          <name>3 Quarkkeulchen mit Apfelmus</name>
+          <note>Eier und daraus hergestellte Erzeugnisse</note>
+          <note>Glutenhaltiges Getreide</note>
+          <note>Milch/Milchzucker (Laktose)</note>
           <note>mit Antioxidationsmittel</note>
           <price role="employee">3.45</price>
           <price role="other">5.10</price>
@@ -628,9 +631,13 @@
       </category>
       <category name="Komponente 5">
         <meal>
-          <name>Putengeschnetzeltes Gyros-Art (9,Gefl) 
- mit Tzatziki</name>
+          <name>Lasagne mit Hackfleisch und Gemüse</name>
+          <note>Eier und daraus hergestellte Erzeugnisse</note>
+          <note>Glutenhaltiges Getreide</note>
           <note>Milch/Milchzucker (Laktose)</note>
+          <note>Schweinefleisch</note>
+          <note>Sellerie und daraus hergestellte Erzeugnisse</note>
+          <note>jodiertes Salz</note>
           <price role="employee">0.00</price>
           <price role="other">0.00</price>
           <price role="student">0.00</price>
@@ -638,10 +645,26 @@
       </category>
       <category name="Vegane Komponente 1">
         <meal>
-          <name>Paprikaschote (Erbsen- und Weizeneiweiß und buntem Gemüse)  
- Paprikasauce</name>
-          <note>Glutenhaltiges Getreide</note>
+          <name>Vegan: Süßkartoffel-Kokos-Soja-Curry</name>
+          <note>Senf und daraus hergestellte Erzeugnisse</note>
+          <note>Sojabohnen und daraus hergestellte Erzeugnisse</note>
           <note>jodiertes Salz</note>
+          <price role="employee">0.00</price>
+          <price role="other">0.00</price>
+          <price role="student">0.00</price>
+        </meal>
+      </category>
+      <category name="Vegetarische Komponente 1">
+        <meal>
+          <name>Lasagne mit Spinat  
+ Lasagne mit Zucchini &amp; Möhre</name>
+          <note>Eier und daraus hergestellte Erzeugnisse</note>
+          <note>Glutenhaltiges Getreide</note>
+          <note>Milch/Milchzucker (Laktose)</note>
+          <note>Sellerie und daraus hergestellte Erzeugnisse</note>
+          <note>jodiertes Salz</note>
+          <note>mit Farbstoff</note>
+          <note>mit Geschmacksverstärker</note>
           <price role="employee">0.00</price>
           <price role="other">0.00</price>
           <price role="student">0.00</price>
@@ -669,13 +692,15 @@
           <price role="student">0.80</price>
         </meal>
         <meal>
-          <name>Kürbisreis</name>
+          <name>Basmatireis</name>
+          <note>jodiertes Salz</note>
           <price role="employee">1.30</price>
           <price role="other">1.80</price>
           <price role="student">0.80</price>
         </meal>
         <meal>
-          <name>Pommes Frites</name>
+          <name>Rosmarinkartoffel</name>
+          <note>jodiertes Salz</note>
           <price role="employee">1.60</price>
           <price role="other">2.10</price>
           <price role="student">1.10</price>
@@ -700,10 +725,14 @@
     <day date="2026-12-09">
       <category name="Tellergericht">
         <meal>
-          <name>Grüner Bohneneintopf mit Rindfleisch, Teller</name>
-          <note>Rindfleisch</note>
+          <name>Erbseneintopf mit Rauchfleisch, Teller</name>
+          <note>Schweinefleisch</note>
           <note>Sellerie und daraus hergestellte Erzeugnisse</note>
+          <note>Sojabohnen und daraus hergestellte Erzeugnisse</note>
           <note>geschwefelt</note>
+          <note>jodiertes Salz</note>
+          <note>mit Antioxidationsmittel</note>
+          <note>mit Konservierungsstoff</note>
           <price role="employee">2.60</price>
           <price role="other">3.65</price>
           <price role="student">1.50</price>
@@ -719,10 +748,14 @@
           <price role="student">1.80</price>
         </meal>
         <meal>
-          <name>Grüner Bohneneintopf mit Rindfleisch, Terrine</name>
-          <note>Rindfleisch</note>
+          <name>Erbseneintopf mit Rauchfleisch, Terrine</name>
+          <note>Schweinefleisch</note>
           <note>Sellerie und daraus hergestellte Erzeugnisse</note>
+          <note>Sojabohnen und daraus hergestellte Erzeugnisse</note>
           <note>geschwefelt</note>
+          <note>jodiertes Salz</note>
+          <note>mit Antioxidationsmittel</note>
+          <note>mit Konservierungsstoff</note>
           <price role="employee">3.75</price>
           <price role="other">5.10</price>
           <price role="student">2.20</price>
@@ -746,11 +779,8 @@
       </category>
       <category name="Vegane Komponente 1">
         <meal>
-          <name>RegioTeller: Sonnenblumenhack-Gemüse Wrap</name>
-          <note>Sellerie und daraus hergestellte Erzeugnisse</note>
-          <note>Senf und daraus hergestellte Erzeugnisse</note>
-          <note>Sesamsamen und daraus hergestellte Erzeugnisse</note>
-          <note>jodiertes Salz</note>
+          <name>Kartoffel-Kürbiskernrösti mit Kräuterquark</name>
+          <note>Milch/Milchzucker (Laktose)</note>
           <price role="employee">0.00</price>
           <price role="other">0.00</price>
           <price role="student">0.00</price>
@@ -827,6 +857,16 @@
           <price role="employee">2.60</price>
           <price role="other">3.65</price>
           <price role="student">1.50</price>
+        </meal>
+        <meal>
+          <name>Waffeln  
+ mit Sauerkirschsoße</name>
+          <note>Eier und daraus hergestellte Erzeugnisse</note>
+          <note>Glutenhaltiges Getreide</note>
+          <note>Milch/Milchzucker (Laktose)</note>
+          <price role="employee">3.45</price>
+          <price role="other">5.10</price>
+          <price role="student">1.80</price>
         </meal>
         <meal>
           <name>Kesselgulasch, Terrine</name>
