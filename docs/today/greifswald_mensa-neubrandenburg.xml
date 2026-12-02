@@ -3,58 +3,40 @@
 <?xml-stylesheet href="https://cdn.jsdelivr.net/npm/om-style@1.0.0/lightgreen.css" type="text/css"?>
 <openmensa version="2.1" xmlns="http://openmensa.org/open-mensa-v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://openmensa.org/open-mensa-v2 http://openmensa.org/open-mensa-v2.xsd">
   <canteen>
-    <day date="2026-12-01">
+    <day date="2026-12-02">
       <category name="Tellergericht">
         <meal>
-          <name>Teller: Soljanka [vegan]</name>
-          <note>Senf und daraus hergestellte Erzeugnisse</note>
-          <note>Sojabohnen und daraus hergestellte Erzeugnisse</note>
-          <note>jodiertes Salz</note>
-          <note>mit Antioxidationsmittel</note>
-          <note>mit Süßungsmittel</note>
+          <name>Teller: Brühnudeln mit Geflügelfleisch (9,Gefl,A,I)</name>
           <price role="employee">2.60</price>
           <price role="other">3.65</price>
           <price role="student">1.50</price>
         </meal>
         <meal>
-          <name>Teller: Grießbrei  
- mit Fruchtsauce</name>
+          <name>4 Pancakes mit Vanillesoße</name>
+          <note>Eier und daraus hergestellte Erzeugnisse</note>
           <note>Glutenhaltiges Getreide</note>
           <note>Milch/Milchzucker (Laktose)</note>
-          <note>mit Antioxidationsmittel</note>
           <note>mit Farbstoff</note>
           <price role="employee">3.45</price>
           <price role="other">5.10</price>
           <price role="student">1.80</price>
         </meal>
         <meal>
-          <name>Terrine: Soljanka [vegan]</name>
-          <note>Senf und daraus hergestellte Erzeugnisse</note>
-          <note>Sojabohnen und daraus hergestellte Erzeugnisse</note>
-          <note>jodiertes Salz</note>
-          <note>mit Antioxidationsmittel</note>
-          <note>mit Süßungsmittel</note>
+          <name>Terrine: Brühnudeln mit Geflügelfleisch (9,Gefl,A,I)</name>
           <price role="employee">3.75</price>
           <price role="other">5.10</price>
           <price role="student">2.20</price>
         </meal>
       </category>
-      <category name="Komponente 1">
+      <category name="Komponente 2">
         <meal>
-          <name>Schlemmerfilet Bordelaise  
- mit Kräutersauce</name>
-          <note>Fische und daraus hergestellte Erzeugnisse</note>
+          <name>Paniertes Schweinelachsschnitzel</name>
+          <note>Eier und daraus hergestellte Erzeugnisse</note>
           <note>Glutenhaltiges Getreide</note>
           <note>Milch/Milchzucker (Laktose)</note>
+          <note>Schweinefleisch</note>
           <note>jodiertes Salz</note>
-          <price role="employee">3.35</price>
-          <price role="other">4.45</price>
-          <price role="student">2.25</price>
-        </meal>
-      </category>
-      <category name="Komponente 3">
-        <meal>
-          <name>Butter Chicken (9,Gefl,G,H)</name>
+          <note>mit Farbstoff</note>
           <price role="employee">3.35</price>
           <price role="other">4.45</price>
           <price role="student">2.25</price>
@@ -62,9 +44,10 @@
       </category>
       <category name="Vegane Komponente 1">
         <meal>
-          <name>6 Crispy Nuggets "Chicken Style" [auf Reisbasis]  
- mit Asia-Dip (süss-scharf)</name>
-          <note>Glutenhaltiges Getreide</note>
+          <name>Bratwurst mit Gemüsefüllung  
+ und Currysoße</name>
+          <note>Sellerie und daraus hergestellte Erzeugnisse</note>
+          <note>Senf und daraus hergestellte Erzeugnisse</note>
           <note>jodiertes Salz</note>
           <note>mit Süßungsmittel</note>
           <price role="employee">3.35</price>
@@ -72,7 +55,25 @@
           <price role="student">2.25</price>
         </meal>
       </category>
+      <category name="Vegetarische Komponente 1">
+        <meal>
+          <name>Buttermilch-Curry mit Kürbis und Karotten [MV]</name>
+          <note>Milch/Milchzucker (Laktose)</note>
+          <note>Senf und daraus hergestellte Erzeugnisse</note>
+          <note>jodiertes Salz</note>
+          <price role="employee">3.60</price>
+          <price role="other">4.70</price>
+          <price role="student">2.50</price>
+        </meal>
+      </category>
       <category name="Beilagen">
+        <meal>
+          <name>Reis</name>
+          <note>jodiertes Salz</note>
+          <price role="employee">1.30</price>
+          <price role="other">1.80</price>
+          <price role="student">0.80</price>
+        </meal>
         <meal>
           <name>Salzkartoffeln</name>
           <note>geschwefelt</note>
@@ -82,23 +83,19 @@
           <price role="student">0.80</price>
         </meal>
         <meal>
-          <name>Laugenstange</name>
+          <name>Rosmarinkartoffel regional</name>
+          <note>Milch/Milchzucker (Laktose)</note>
+          <note>jodiertes Salz</note>
+          <price role="employee">1.60</price>
+          <price role="other">2.10</price>
+          <price role="student">1.10</price>
+        </meal>
+        <meal>
+          <name>Naan - Brot</name>
           <note>Glutenhaltiges Getreide</note>
+          <note>Sojabohnen und daraus hergestellte Erzeugnisse</note>
           <note>jodiertes Salz</note>
-          <price role="employee">1.30</price>
-          <price role="other">1.80</price>
-          <price role="student">0.80</price>
-        </meal>
-        <meal>
-          <name>Reis</name>
-          <note>geschwefelt</note>
-          <note>jodiertes Salz</note>
-          <price role="employee">1.30</price>
-          <price role="other">1.80</price>
-          <price role="student">0.80</price>
-        </meal>
-        <meal>
-          <name>Pommes Frites</name>
+          <note>mit Antioxidationsmittel</note>
           <price role="employee">1.60</price>
           <price role="other">2.10</price>
           <price role="student">1.10</price>
@@ -106,11 +103,17 @@
       </category>
       <category name="Gemüse">
         <meal>
-          <name>Blumenkohlgemüse</name>
+          <name>Grüne Bohnen</name>
           <note>jodiertes Salz</note>
-          <price role="employee">1.50</price>
-          <price role="other">2.00</price>
-          <price role="student">1.00</price>
+          <price role="employee">1.30</price>
+          <price role="other">1.80</price>
+          <price role="student">0.80</price>
+        </meal>
+        <meal>
+          <name>Feldsalat</name>
+          <price role="employee">1.30</price>
+          <price role="other">1.80</price>
+          <price role="student">0.80</price>
         </meal>
       </category>
       <category name="Salate und Desserts">
