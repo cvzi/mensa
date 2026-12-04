@@ -29,18 +29,19 @@
         </meal>
         <meal>
           <name>Erbsen</name>
-          <price role="employee">0.95</price>
-          <price role="other">0.00</price>
-          <price role="student">0.65</price>
-        </meal>
-        <meal>
-          <name>Erbsen</name>
           <price role="employee">1.00</price>
           <price role="other">0.00</price>
           <price role="student">0.60</price>
         </meal>
         <meal>
+          <name>Erbsen</name>
+          <price role="employee">0.95</price>
+          <price role="other">0.00</price>
+          <price role="student">0.65</price>
+        </meal>
+        <meal>
           <name>Erbsen und Möhren</name>
+          <note>Vegan</note>
           <price role="employee">0.75</price>
           <price role="other">0.00</price>
           <price role="student">0.45</price>
@@ -557,10 +558,9 @@
           <note>Enthält Laktose</note>
           <note>Enthält Milch</note>
           <note>Enthält Schalenfrüchte Haselnuss</note>
-          <note>Vegetarisch</note>
-          <price role="employee">0.95</price>
+          <price role="employee">0.50</price>
           <price role="other">0.00</price>
-          <price role="student">0.55</price>
+          <price role="student">0.30</price>
         </meal>
         <meal>
           <name>Rahmwirsing</name>
@@ -570,15 +570,6 @@
           <price role="employee">1.10</price>
           <price role="other">0.00</price>
           <price role="student">0.65</price>
-        </meal>
-        <meal>
-          <name>Vollkorn Penne</name>
-          <note>Enthält Gluten</note>
-          <note>Enthält Weizen Gluten</note>
-          <note>Vegan</note>
-          <price role="employee">0.50</price>
-          <price role="other">0.00</price>
-          <price role="student">0.30</price>
         </meal>
       </category>
       <category name="Fleisch">
@@ -594,6 +585,21 @@
         </meal>
       </category>
       <category name="1 - Vegan/vegetarisch">
+        <meal>
+          <name>Kurkuma Kokossuppe mit Reis, Kaiserbrötchen</name>
+          <note>Enthält Alkohol</note>
+          <note>Enthält Gluten</note>
+          <note>Enthält Sesamsamen</note>
+          <note>Enthält Soja</note>
+          <note>Enthält Weizen Gluten</note>
+          <note>Mit Farbstoff</note>
+          <note>Mit Geschmacksverstärker</note>
+          <note>Mit Konservierungsstoff</note>
+          <note>Vegan</note>
+          <price role="employee">2.05</price>
+          <price role="other">0.00</price>
+          <price role="student">1.20</price>
+        </meal>
         <meal>
           <name>Kurkuma Kokossuppe mit Reis, Kaiserbrötchen</name>
           <note>Enthält Alkohol</note>
@@ -648,7 +654,7 @@
           <price role="student">0.77</price>
         </meal>
       </category>
-      <category name="VGT - Vegan/vegetarisch">
+      <category name="VGT - Sonstiges">
         <meal>
           <name>Pasta Theke</name>
           <note>Enthält Eier</note>
@@ -738,6 +744,18 @@
           <price role="student">0.65</price>
         </meal>
         <meal>
+          <name>Dessertbecher</name>
+          <note>D</note>
+          <note>Enthält Gelatine</note>
+          <note>Enthält Hafer Gluten</note>
+          <note>Enthält Laktose</note>
+          <note>Enthält Milch</note>
+          <note>Enthält Weizen Gluten</note>
+          <price role="employee">1.10</price>
+          <price role="other">0.00</price>
+          <price role="student">0.65</price>
+        </meal>
+        <meal>
           <name>Erbsen und Möhren</name>
           <price role="employee">0.75</price>
           <price role="other">0.00</price>
@@ -748,6 +766,15 @@
           <price role="employee">0.60</price>
           <price role="other">0.00</price>
           <price role="student">0.35</price>
+        </meal>
+        <meal>
+          <name>Pfirsichquark, Dessert Topping</name>
+          <note>Enthält Laktose</note>
+          <note>Enthält Milch</note>
+          <note>Enthält Schalenfrüchte Haselnuss</note>
+          <price role="employee">0.50</price>
+          <price role="other">0.00</price>
+          <price role="student">0.30</price>
         </meal>
         <meal>
           <name>Pommes frites</name>
@@ -773,23 +800,6 @@
           <price role="employee">4.30</price>
           <price role="other">0.00</price>
           <price role="student">2.00</price>
-        </meal>
-      </category>
-      <category name="VGT - Vegan/vegetarisch">
-        <meal>
-          <name>Pasta Theke</name>
-          <note>Enthält Eier</note>
-          <note>Enthält Fisch</note>
-          <note>Enthält Gluten</note>
-          <note>Enthält Laktose</note>
-          <note>Enthält Milch</note>
-          <note>Enthält Roggen Gluten</note>
-          <note>Enthält Sellerie</note>
-          <note>Enthält Soja</note>
-          <note>Enthält Weizen Gluten</note>
-          <price role="employee">0.97</price>
-          <price role="other">2.91</price>
-          <price role="student">0.77</price>
         </meal>
       </category>
       <category name="Speiseplan">
@@ -818,6 +828,16 @@
     <day date="2026-12-07">
       <category name="Beilagen">
         <meal>
+          <name>Beerenquark, Dessert Topping</name>
+          <note>Enthält Laktose</note>
+          <note>Enthält Milch</note>
+          <note>Enthält Schalenfrüchte Haselnuss</note>
+          <note>Vegetarisch</note>
+          <price role="employee">1.10</price>
+          <price role="other">0.00</price>
+          <price role="student">0.65</price>
+        </meal>
+        <meal>
           <name>Beilagensalat</name>
           <note>Enthält Eier</note>
           <note>Enthält Sellerie</note>
@@ -845,6 +865,21 @@
           <price role="employee">0.70</price>
           <price role="other">0.00</price>
           <price role="student">0.40</price>
+        </meal>
+        <meal>
+          <name>Rosenkohl</name>
+          <note>Vegan</note>
+          <price role="employee">1.00</price>
+          <price role="other">0.00</price>
+          <price role="student">0.60</price>
+        </meal>
+        <meal>
+          <name>Süß-saures Gemüse</name>
+          <note>Mit Antioxidationsmittel</note>
+          <note>Vegan</note>
+          <price role="employee">0.95</price>
+          <price role="other">0.00</price>
+          <price role="student">0.55</price>
         </meal>
         <meal>
           <name>Süßkartoffel-Rosenkohl Curry</name>
@@ -916,7 +951,7 @@
           <price role="student">1.25</price>
         </meal>
       </category>
-      <category name="VGT - Vegan/vegetarisch">
+      <category name="VGT - Sonstiges">
         <meal>
           <name>Pasta Theke</name>
           <note>Enthält Eier</note>
@@ -944,6 +979,16 @@
     </day>
     <day date="2026-12-08">
       <category name="Beilagen">
+        <meal>
+          <name>Beerenquark, Dessert Topping</name>
+          <note>Enthält Laktose</note>
+          <note>Enthält Milch</note>
+          <note>Enthält Schalenfrüchte Haselnuss</note>
+          <note>Vegetarisch</note>
+          <price role="employee">1.10</price>
+          <price role="other">0.00</price>
+          <price role="student">0.65</price>
+        </meal>
         <meal>
           <name>Beilagensalat</name>
           <note>Enthält Eier</note>
@@ -1038,7 +1083,7 @@
           <price role="student">1.55</price>
         </meal>
       </category>
-      <category name="VGT - Vegan/vegetarisch">
+      <category name="VGT - Sonstiges">
         <meal>
           <name>Pasta Theke</name>
           <note>Enthält Eier</note>
@@ -1157,7 +1202,7 @@
           <price role="student">0.77</price>
         </meal>
       </category>
-      <category name="VGT - Vegan/vegetarisch">
+      <category name="VGT - Sonstiges">
         <meal>
           <name>Pasta Theke</name>
           <note>Enthält Eier</note>
@@ -1290,7 +1335,7 @@
           <price role="student">1.50</price>
         </meal>
       </category>
-      <category name="VGT - Vegan/vegetarisch">
+      <category name="VGT - Sonstiges">
         <meal>
           <name>Pasta Theke</name>
           <note>Enthält Eier</note>
@@ -1379,7 +1424,7 @@
           <price role="student">0.40</price>
         </meal>
       </category>
-      <category name="VGT - Vegan/vegetarisch">
+      <category name="VGT - Sonstiges">
         <meal>
           <name>Pasta Theke</name>
           <note>Enthält Eier</note>

@@ -3,46 +3,6 @@
 <?xml-stylesheet href="https://cdn.jsdelivr.net/npm/om-style@1.0.0/lightgreen.css" type="text/css"?>
 <openmensa version="2.1" xmlns="http://openmensa.org/open-mensa-v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://openmensa.org/open-mensa-v2 http://openmensa.org/open-mensa-v2.xsd">
   <canteen>
-    <day date="2026-12-03">
-      <category name="fleischlos">
-        <meal>
-          <name>Nudeln mit Kaisergemüse dazu Soße Hollandaise, hausgemachter Blechkuchen 6,00 € Nudeln mit Kaisergemüse dazu Soße Hollandaise [A1,C,G] hausgemachter Blechkuchen [A1,10,G,C,H,K]</name>
-          <note>Weizen</note>
-          <note>fleischlos</note>
-          <note>mit Backtriebmittel</note>
-          <note>mit Ei</note>
-          <note>mit Milchprodukten (lactosehaltig)</note>
-          <note>mit Schalenfrüchten (z.B. Nüsse, Mandeln)</note>
-          <note>mit Sesam</note>
-          <price role="student">6.00</price>
-        </meal>
-      </category>
-      <category name="muslimisch">
-        <meal>
-          <name>Nudeln mit Kaisergemüse dazu Soße Hollandaise, hausgemachter Blechkuchen 6,00 € Nudeln mit Kaisergemüse dazu Soße Hollandaise [A1,C,G] hausgemachter Blechkuchen [A1,10,G,C,H,K]</name>
-          <note>Weizen</note>
-          <note>mit Backtriebmittel</note>
-          <note>mit Ei</note>
-          <note>mit Milchprodukten (lactosehaltig)</note>
-          <note>mit Schalenfrüchten (z.B. Nüsse, Mandeln)</note>
-          <note>mit Sesam</note>
-          <price role="student">6.00</price>
-        </meal>
-      </category>
-      <category name="Teenager fleischlos">
-        <meal>
-          <name>Nudeln mit Kaisergemüse dazu Soße Hollandaise, hausgemachter Blechkuchen 6,80 € Nudeln mit Kaisergemüse dazu Soße Hollandaise [A1,C,G] hausgemachter Blechkuchen [A1,10,G,C,H,K]</name>
-          <note>Weizen</note>
-          <note>fleischlos</note>
-          <note>mit Backtriebmittel</note>
-          <note>mit Ei</note>
-          <note>mit Milchprodukten (lactosehaltig)</note>
-          <note>mit Schalenfrüchten (z.B. Nüsse, Mandeln)</note>
-          <note>mit Sesam</note>
-          <price role="student">6.80</price>
-        </meal>
-      </category>
-    </day>
     <day date="2026-12-07">
       <category name="fleischlos">
         <meal>
@@ -93,6 +53,13 @@
           <price role="student">6.00</price>
         </meal>
       </category>
+      <category name="normal">
+        <meal>
+          <name>Bratwürstchen mit Kartoffelpüree und Fit-Mix-Gemüsemischung 6,00 € Bratwürstchen mit Kartoffelpüree und Fit-Mix-Gemüsemischung [G]</name>
+          <note>mit Milchprodukten (lactosehaltig)</note>
+          <price role="student">6.00</price>
+        </meal>
+      </category>
       <category name="Teenager fleischlos">
         <meal>
           <name>Karotten-Sesam-Sticks mit Kartoffelpüree und Gemüserahmsoße 6,80 € Karotten-Sesam-Sticks mit Kartoffelpüree und Gemüserahmsoße [A1,C,G,I]</name>
@@ -102,13 +69,6 @@
           <note>mit Milchprodukten (lactosehaltig)</note>
           <note>mit Sellerie</note>
           <price role="student">6.80</price>
-        </meal>
-      </category>
-      <category name="normal">
-        <meal>
-          <name>Bratwürstchen mit Kartoffelpüree und Fit-Mix-Gemüsemischung 6,00 € Bratwürstchen mit Kartoffelpüree und Fit-Mix-Gemüsemischung [G]</name>
-          <note>mit Milchprodukten (lactosehaltig)</note>
-          <price role="student">6.00</price>
         </meal>
       </category>
       <category name="Teenager normal">
@@ -179,17 +139,6 @@
           <price role="student">6.00</price>
         </meal>
       </category>
-      <category name="Teenager fleischlos">
-        <meal>
-          <name>Semmelknödel mit Rahmwaldpilzen, kleiner Rotkohlsalat 6,80 € Semmelknödel mit Rahmwaldpilzen [10,A1,C,G] kleiner Rotkohlsalat</name>
-          <note>Weizen</note>
-          <note>fleischlos</note>
-          <note>mit Backtriebmittel</note>
-          <note>mit Ei</note>
-          <note>mit Milchprodukten (lactosehaltig)</note>
-          <price role="student">6.80</price>
-        </meal>
-      </category>
       <category name="normal">
         <meal>
           <name>Hähnchennuggets mit Röstkartoffelwürfel und Tomatenketchup 6,00 € Hähnchennuggets mit Röstkartoffelwürfel und Tomatenketchup [10,A1,C,G,J]</name>
@@ -200,6 +149,17 @@
           <note>mit Milchprodukten (lactosehaltig)</note>
           <note>mit Senf</note>
           <price role="student">6.00</price>
+        </meal>
+      </category>
+      <category name="Teenager fleischlos">
+        <meal>
+          <name>Semmelknödel mit Rahmwaldpilzen, kleiner Rotkohlsalat 6,80 € Semmelknödel mit Rahmwaldpilzen [10,A1,C,G] kleiner Rotkohlsalat</name>
+          <note>Weizen</note>
+          <note>fleischlos</note>
+          <note>mit Backtriebmittel</note>
+          <note>mit Ei</note>
+          <note>mit Milchprodukten (lactosehaltig)</note>
+          <price role="student">6.80</price>
         </meal>
       </category>
       <category name="Teenager normal">
@@ -236,16 +196,6 @@
           <price role="student">6.00</price>
         </meal>
       </category>
-      <category name="Teenager fleischlos">
-        <meal>
-          <name>Gemüseklößchen mit Rahmsoße und Petersilienkartoffeln 6,80 € Gemüseklößchen mit Rahmsoße und Petersilienkartoffeln [A1,I,J,]</name>
-          <note>Weizen</note>
-          <note>fleischlos</note>
-          <note>mit Sellerie</note>
-          <note>mit Senf</note>
-          <price role="student">6.80</price>
-        </meal>
-      </category>
       <category name="normal">
         <meal>
           <name>Schwedische Köttbular mit Bratensoße, dazu Petersilienkartoffeln 6,00 € Schwedische Köttbular mit Bratensoße, dazu Petersilienkartoffeln [A,C,G,J,I,10]</name>
@@ -256,6 +206,16 @@
           <note>mit Sellerie</note>
           <note>mit Senf</note>
           <price role="student">6.00</price>
+        </meal>
+      </category>
+      <category name="Teenager fleischlos">
+        <meal>
+          <name>Gemüseklößchen mit Rahmsoße und Petersilienkartoffeln 6,80 € Gemüseklößchen mit Rahmsoße und Petersilienkartoffeln [A1,I,J,]</name>
+          <note>Weizen</note>
+          <note>fleischlos</note>
+          <note>mit Sellerie</note>
+          <note>mit Senf</note>
+          <price role="student">6.80</price>
         </meal>
       </category>
       <category name="Teenager normal">
@@ -274,7 +234,7 @@
     <day date="2026-12-15">
       <category name="fleischlos">
         <meal>
-          <name>Nudeln mit Kürbissoße, Körnertopping, Spekulatius Creme 6,00 € Nudeln mit Kürbissoße, Körnertopping [A1,C,G,I] Spekulatius Creme [2,10,A1,GH1,H2,]</name>
+          <name>Nudeln mit Kürbissoße, Körnertopping 6,00 € Nudeln mit Kürbissoße, Körnertopping [A1,C,G,I]</name>
           <note>Weizen</note>
           <note>fleischlos</note>
           <note>mit Backtriebmittel</note>
@@ -287,7 +247,7 @@
       </category>
       <category name="muslimisch">
         <meal>
-          <name>Nudeln mit Kürbissoße, Körnertopping, Spekulatius Creme 6,00 € Nudeln mit Kürbissoße, Körnertopping [A1,C,G,I] Spekulatius Creme [2,10,A1,GH1,H2,]</name>
+          <name>Nudeln mit Kürbissoße, Körnertopping 6,00 € Nudeln mit Kürbissoße, Körnertopping [A1,C,G,I]</name>
           <note>Weizen</note>
           <note>mit Backtriebmittel</note>
           <note>mit Ei</note>
@@ -299,7 +259,7 @@
       </category>
       <category name="Teenager fleischlos">
         <meal>
-          <name>Eierspätzle mit Kürbissoße &amp; Körnertopping, Spekulatius Creme 6,80 € Eierspätzle mit Kürbissoße &amp; Körnertopping [A1,C,G,I] Spekulatius Creme [2,10,A1,GH1,H2,]</name>
+          <name>Eierspätzle mit Kürbissoße &amp; Körnertopping 6,80 € Eierspätzle mit Kürbissoße &amp; Körnertopping [A1,C,G,I]</name>
           <note>Weizen</note>
           <note>fleischlos</note>
           <note>mit Backtriebmittel</note>
@@ -361,6 +321,15 @@
           <price role="student">6.00</price>
         </meal>
       </category>
+      <category name="normal">
+        <meal>
+          <name>Currywurst pikant mit Wedges &amp; Currysauce, Fruchtjoghurt 6,00 € Currywurst pikant mit Wedges &amp; Currysauce [A1,10] Fruchtjoghurt [G]</name>
+          <note>Weizen</note>
+          <note>mit Backtriebmittel</note>
+          <note>mit Milchprodukten (lactosehaltig)</note>
+          <price role="student">6.00</price>
+        </meal>
+      </category>
       <category name="Teenager fleischlos">
         <meal>
           <name>Currywurst pikant mit Wedges &amp; Currysauce 6,80 € Currywurst pikant mit Wedges &amp; Currysauce [A1,10]</name>
@@ -369,15 +338,6 @@
           <note>mit Backtriebmittel</note>
           <note>mit Milchprodukten (lactosehaltig)</note>
           <price role="student">6.80</price>
-        </meal>
-      </category>
-      <category name="normal">
-        <meal>
-          <name>Currywurst pikant mit Wedges &amp; Currysauce, Fruchtjoghurt 6,00 € Currywurst pikant mit Wedges &amp; Currysauce [A1,10] Fruchtjoghurt [G]</name>
-          <note>Weizen</note>
-          <note>mit Backtriebmittel</note>
-          <note>mit Milchprodukten (lactosehaltig)</note>
-          <price role="student">6.00</price>
         </meal>
       </category>
       <category name="Teenager normal">
