@@ -4,6 +4,29 @@
 <openmensa version="2.1" xmlns="http://openmensa.org/open-mensa-v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://openmensa.org/open-mensa-v2 http://openmensa.org/open-mensa-v2.xsd">
   <canteen>
     <day date="2026-12-07">
+      <category name="Schwein">
+        <meal>
+          <name>Schnitzel "Wiener Art" vom Schwein, dazu Kartoffelsalat</name>
+          <note>Schwein</note>
+          <note>Senf</note>
+          <note>Weizen</note>
+          <note>glutenhaltiges Getreide</note>
+          <note>konserviert</note>
+          <note>mit Farbstoff</note>
+          <price role="employee">0.00</price>
+          <price role="other">0.00</price>
+          <price role="student">0.00</price>
+        </meal>
+        <meal>
+          <name>Schnitzel "Wiener Art" vom Schwein mit Super Crunch Pommes frites oder Kartoffelsalat</name>
+          <note>Schwein</note>
+          <note>Weizen</note>
+          <note>glutenhaltiges Getreide</note>
+          <price role="employee">5.50</price>
+          <price role="other">6.45</price>
+          <price role="student">4.10</price>
+        </meal>
+      </category>
       <category name="Vegan">
         <meal>
           <name>Miso Ramen Nudelsuppe mit Seealgen</name>
@@ -45,17 +68,6 @@
           <price role="employee">4.70</price>
           <price role="other">5.65</price>
           <price role="student">3.35</price>
-        </meal>
-      </category>
-      <category name="Schwein">
-        <meal>
-          <name>Schnitzel "Wiener Art" vom Schwein mit Super Crunch Pommes frites</name>
-          <note>Schwein</note>
-          <note>Weizen</note>
-          <note>glutenhaltiges Getreide</note>
-          <price role="employee">5.50</price>
-          <price role="other">6.45</price>
-          <price role="student">4.10</price>
         </meal>
       </category>
     </day>
@@ -320,7 +332,7 @@
       </category>
       <category name="Rind">
         <meal>
-          <name>Fränkischer Sauerbraten an Lebkuchensoße mit Preiselbeeren, Rotkohl dazu Kartoffelkloß</name>
+          <name>Rinderschmorbraten mit Rotkohl dazu Kartoffelkloß</name>
           <note>Alkohol</note>
           <note>Gerste</note>
           <note>Hafer</note>
@@ -354,19 +366,29 @@
           <price role="other">1.80</price>
           <price role="student">1.50</price>
         </meal>
+      </category>
+      <category name="Gefluegel">
         <meal>
-          <name>Linsentaler mit hausgemachtem Humus-Dip dazu gebackenen Criss Cuts - Gitterkartoffeln</name>
-          <note>Dinkel</note>
+          <name>Geschnetzeltes von der Hähnchenbrust dazu Fussili</name>
+          <note>Geflügel</note>
+          <note>Weizen</note>
+          <note>glutenhaltiges Getreide</note>
+          <price role="employee">5.80</price>
+          <price role="other">6.75</price>
+          <price role="student">4.35</price>
+        </meal>
+      </category>
+      <category name="Vegan">
+        <meal>
+          <name>Süßkartoffel-Amaranth-Bratling mit hausgemachtem Humus-Dip dazu gebackenen Criss Cuts - Gitterkartoffeln</name>
           <note>Knoblauch</note>
-          <note>Milch (einschließlich Lactose)</note>
           <note>Schwefeldioxid und Sulfite</note>
-          <note>Sellerie</note>
           <note>Sesamsamen</note>
           <note>Weizen</note>
           <note>glutenhaltiges Getreide</note>
-          <price role="employee">6.60</price>
-          <price role="other">7.55</price>
-          <price role="student">5.15</price>
+          <price role="employee">6.30</price>
+          <price role="other">7.25</price>
+          <price role="student">4.85</price>
         </meal>
       </category>
     </day>
@@ -379,6 +401,29 @@
           <price role="employee">1.60</price>
           <price role="other">1.80</price>
           <price role="student">1.50</price>
+        </meal>
+        <meal>
+          <name>Falafelbällchen, dazu Tomatenreis</name>
+          <note>Knoblauch</note>
+          <note>Schwefeldioxid und Sulfite</note>
+          <note>Weizen</note>
+          <note>glutenhaltiges Getreide</note>
+          <price role="employee">5.00</price>
+          <price role="other">5.95</price>
+          <price role="student">3.65</price>
+        </meal>
+      </category>
+      <category name="Rind">
+        <meal>
+          <name>Chili con Carne aus reinem frischem Rinderhack mit Tabasco &amp; Sour Cream, dazu Country Wedges</name>
+          <note>Milch (einschließlich Lactose)</note>
+          <note>Rind/Kalb</note>
+          <note>Sellerie</note>
+          <note>Weizen</note>
+          <note>glutenhaltiges Getreide</note>
+          <price role="employee">7.20</price>
+          <price role="other">8.15</price>
+          <price role="student">5.70</price>
         </meal>
       </category>
     </day>
@@ -398,24 +443,26 @@
           <price role="other">1.80</price>
           <price role="student">1.50</price>
         </meal>
+      </category>
+      <category name="Vegan">
         <meal>
-          <name>Teigtaschen "Mezzelune Spinaci" mit Bergkäsesoße</name>
+          <name>Ravioli Gemüse-Dal mit Tomatensoße</name>
           <note>Knoblauch</note>
-          <note>Milch (einschließlich Lactose)</note>
           <note>Schwefeldioxid und Sulfite</note>
+          <note>Soja</note>
           <note>Weizen</note>
           <note>geschwefelt</note>
           <note>glutenhaltiges Getreide</note>
           <note>mit Antioxidationsmittel</note>
           <note>mit Farbstoff</note>
-          <price role="employee">5.00</price>
-          <price role="other">5.95</price>
-          <price role="student">3.65</price>
+          <price role="employee">5.20</price>
+          <price role="other">6.15</price>
+          <price role="student">3.80</price>
         </meal>
       </category>
       <category name="Fisch">
         <meal>
-          <name>Gebackenes Seelachsfilet mit hausgemachter Remouladensoße dazu Salzkartoffeln</name>
+          <name>Seelachsfilet in Kürbiskernpanade mit hausgemachte Remouladensoße dazu Salzkartoffeln</name>
           <note>Eier</note>
           <note>Fisch</note>
           <note>Fische</note>

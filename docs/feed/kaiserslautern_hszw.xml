@@ -4,6 +4,19 @@
 <openmensa version="2.1" xmlns="http://openmensa.org/open-mensa-v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://openmensa.org/open-mensa-v2 http://openmensa.org/open-mensa-v2.xsd">
   <canteen>
     <day date="2026-12-07">
+      <category name="Essen II Drehkreuz/Ampel">
+        <meal>
+          <name>Sesam-Karotten-Sticks mit Kräuter-Dip, Pommes Rissolees und Salat</name>
+          <note>Glutenhaltiges Getreide</note>
+          <note>Plant-based Menü</note>
+          <note>Schalenfrüchte (Nüsse)</note>
+          <note>Senf</note>
+          <note>Sesam</note>
+          <price role="employee">5.55</price>
+          <price role="other">5.55</price>
+          <price role="student">5.55</price>
+        </meal>
+      </category>
       <category name="Essen I Drehkreuz/Ampel">
         <meal>
           <name>Paniertes Putenschnitzel, Käsesoße, Pommes Rissolees und Salat</name>
@@ -23,36 +36,8 @@
           <price role="student">5.55</price>
         </meal>
       </category>
-      <category name="Essen II Drehkreuz/Ampel">
-        <meal>
-          <name>Sesam-Karotten-Sticks mit Kräuter-Dip, Pommes Rissolees und Salat</name>
-          <note>Glutenhaltiges Getreide</note>
-          <note>Plant-based Menü</note>
-          <note>Schalenfrüchte (Nüsse)</note>
-          <note>Senf</note>
-          <note>Sesam</note>
-          <price role="employee">5.55</price>
-          <price role="other">5.55</price>
-          <price role="student">5.55</price>
-        </meal>
-      </category>
     </day>
     <day date="2026-12-08">
-      <category name="Essen II Drehkreuz/Ampel">
-        <meal>
-          <name>Geschnetzeltes aus veganen Filetstreifen mit Champignons, Kartoffelrösti und Brokkoli mit Mandelbutter, dazu Feldsalat mit Balsamicodressing</name>
-          <note>Farbstoff</note>
-          <note>Plant-based Menü</note>
-          <note>Schwefeldioxid ("SO2") und Sulfite</note>
-          <note>Senf</note>
-          <note>Soja</note>
-          <note>geschwefelt</note>
-          <note>kann Restalkohol enthalten</note>
-          <price role="employee">5.55</price>
-          <price role="other">5.55</price>
-          <price role="student">5.55</price>
-        </meal>
-      </category>
       <category name="Essen I Drehkreuz/Ampel">
         <meal>
           <name>Kalbsgeschnetzeltes mit Champignons in Rahmsoße, Kartoffelrösti, Brokkoli mit Mandelbutter, dazu Feldsalat mit Balsamicodressing</name>
@@ -70,25 +55,23 @@
           <price role="student">5.55</price>
         </meal>
       </category>
-    </day>
-    <day date="2026-12-09">
       <category name="Essen II Drehkreuz/Ampel">
         <meal>
-          <name>Burrito mit feuriger veggie.hack-Gemüsefüllung, veganem Reibkäse, Kräuter-Mayonaise und Salat</name>
-          <note>Eier und Eierzeugnisse</note>
+          <name>Geschnetzeltes aus veganen Filetstreifen mit Champignons, Kartoffelrösti und Brokkoli mit Mandelbutter, dazu Feldsalat mit Balsamicodressing</name>
           <note>Farbstoff</note>
-          <note>Geschmacksverstärker</note>
-          <note>Glutenhaltiges Getreide</note>
-          <note>Konservierungsstoff</note>
-          <note>Laktose</note>
-          <note>Plant-baed Menü</note>
+          <note>Plant-based Menü</note>
+          <note>Schwefeldioxid ("SO2") und Sulfite</note>
           <note>Senf</note>
           <note>Soja</note>
+          <note>geschwefelt</note>
+          <note>kann Restalkohol enthalten</note>
           <price role="employee">5.55</price>
           <price role="other">5.55</price>
           <price role="student">5.55</price>
         </meal>
       </category>
+    </day>
+    <day date="2026-12-09">
       <category name="Essen I Drehkreuz/Ampel">
         <meal>
           <name>Burrito: Tortilla mit feuriger Rindfleisch-Gemüsefüllung, geriebenem Käse, Sour Cream und Salat</name>
@@ -106,20 +89,25 @@
           <price role="student">5.55</price>
         </meal>
       </category>
-    </day>
-    <day date="2026-12-10">
       <category name="Essen II Drehkreuz/Ampel">
         <meal>
-          <name>Linsenbolognese mit Bandnudeln und Salat</name>
+          <name>Burrito mit feuriger veggie.hack-Gemüsefüllung, veganem Reibkäse, Kräuter-Mayonaise und Salat</name>
+          <note>Eier und Eierzeugnisse</note>
           <note>Farbstoff</note>
+          <note>Geschmacksverstärker</note>
           <note>Glutenhaltiges Getreide</note>
-          <note>Plant-based Menü</note>
-          <note>Sellerie</note>
+          <note>Konservierungsstoff</note>
+          <note>Laktose</note>
+          <note>Plant-baed Menü</note>
+          <note>Senf</note>
+          <note>Soja</note>
           <price role="employee">5.55</price>
           <price role="other">5.55</price>
           <price role="student">5.55</price>
         </meal>
       </category>
+    </day>
+    <day date="2026-12-10">
       <category name="Essen I Drehkreuz/Ampel">
         <meal>
           <name>Bandnudeln mit Wildlachswürfeln, Basilikum-Rahmsoße und Salat</name>
@@ -128,6 +116,18 @@
           <note>Glutenhaltiges Getreide</note>
           <note>Laktose</note>
           <note>Soja</note>
+          <price role="employee">5.55</price>
+          <price role="other">5.55</price>
+          <price role="student">5.55</price>
+        </meal>
+      </category>
+      <category name="Essen II Drehkreuz/Ampel">
+        <meal>
+          <name>Linsenbolognese mit Bandnudeln und Salat</name>
+          <note>Farbstoff</note>
+          <note>Glutenhaltiges Getreide</note>
+          <note>Plant-based Menü</note>
+          <note>Sellerie</note>
           <price role="employee">5.55</price>
           <price role="other">5.55</price>
           <price role="student">5.55</price>
@@ -156,6 +156,161 @@
           <note>Glutenhaltiges Getreide</note>
           <note>Laktose</note>
           <note>Vegetarisches Menü</note>
+          <price role="employee">5.55</price>
+          <price role="other">5.55</price>
+          <price role="student">5.55</price>
+        </meal>
+      </category>
+    </day>
+    <day date="2026-12-14">
+      <category name="Essen I Drehkreuz/Ampel">
+        <meal>
+          <name>Bolognese mit Rinderhackfleisch, Spaghetti und geriebener Hartkäse, dazu Salat</name>
+          <note>Eier und Eierzeugnisse</note>
+          <note>Farbstoff</note>
+          <note>Glutenhaltiges Getreide</note>
+          <note>Laktose</note>
+          <note>Rind</note>
+          <note>Schwefeldioxid ("SO2") und Sulfite</note>
+          <note>Sellerie</note>
+          <note>Soja</note>
+          <note>geschwefelt</note>
+          <price role="employee">5.55</price>
+          <price role="other">5.55</price>
+          <price role="student">5.55</price>
+        </meal>
+      </category>
+      <category name="Essen II Drehkreuz/Ampel">
+        <meal>
+          <name>Spaghetti, Spinat-Käse-Soße, veganer Käse oder Walnusscrunch und Salat</name>
+          <note>Farbstoff</note>
+          <note>Glutenhaltiges Getreide</note>
+          <note>Plant based Menü</note>
+          <note>Schalenfrüchte (Nüsse)</note>
+          <price role="employee">5.55</price>
+          <price role="other">5.55</price>
+          <price role="student">5.55</price>
+        </meal>
+      </category>
+    </day>
+    <day date="2026-12-15">
+      <category name="Essen II Drehkreuz/Ampel">
+        <meal>
+          <name>Mediterranes Gemüse mit Quorn-Geschnetzeltes, Reis und Salat</name>
+          <note>Plant-based Menü</note>
+          <note>geschwärzt</note>
+          <price role="employee">5.55</price>
+          <price role="other">5.55</price>
+          <price role="student">5.55</price>
+        </meal>
+      </category>
+      <category name="Essen I Drehkreuz/Ampel">
+        <meal>
+          <name>Hähnchengeschnetzeltes in mediterraner Soße, Reis und Salat</name>
+          <note>Geflügel</note>
+          <note>Glutenhaltiges Getreide</note>
+          <note>Soja</note>
+          <note>geschwärzt</note>
+          <price role="employee">5.55</price>
+          <price role="other">5.55</price>
+          <price role="student">5.55</price>
+        </meal>
+      </category>
+    </day>
+    <day date="2026-12-16">
+      <category name="Essen I Drehkreuz/Ampel">
+        <meal>
+          <name>Paniertes Schweineschnitzel Mailänder Art mit Tomatensoße, Penne und Salat</name>
+          <note>Farbstoff</note>
+          <note>Glutenhaltiges Getreide</note>
+          <note>Schwein</note>
+          <note>Sellerie</note>
+          <note>Senf</note>
+          <price role="employee">5.55</price>
+          <price role="other">5.55</price>
+          <price role="student">5.55</price>
+        </meal>
+      </category>
+      <category name="Essen II Drehkreuz/Ampel">
+        <meal>
+          <name>Valess Schnitzel Mailänder-Art mit Tomatensoße,Penne und Salat</name>
+          <note>Eier und Eierzeugnisse</note>
+          <note>Farbstoff</note>
+          <note>Glutenhaltiges Getreide</note>
+          <note>Laktose</note>
+          <note>Sellerie</note>
+          <note>Senf</note>
+          <note>Vegetarisches Menü</note>
+          <price role="employee">5.55</price>
+          <price role="other">5.55</price>
+          <price role="student">5.55</price>
+        </meal>
+      </category>
+    </day>
+    <day date="2026-12-17">
+      <category name="Essen I Drehkreuz/Ampel">
+        <meal>
+          <name>Chili Cheese Fritten: Große Portion Steakhouse-Fries mit hausgemachtem Chili con Carne, geriebenem Cheddar, roten Zwiebeln und Coleslaw</name>
+          <note>Eier und Eierzeugnisse</note>
+          <note>Farbstoff</note>
+          <note>Geschmacksverstärker</note>
+          <note>Glutenhaltiges Getreide</note>
+          <note>Laktose</note>
+          <note>Poutine canadian streetfood - Crazy friesday</note>
+          <note>Rind</note>
+          <note>Schwefeldioxid ("SO2") und Sulfite</note>
+          <note>Sellerie</note>
+          <note>Senf</note>
+          <note>geschwefelt</note>
+          <price role="employee">5.55</price>
+          <price role="other">5.55</price>
+          <price role="student">5.55</price>
+        </meal>
+      </category>
+      <category name="Essen II Drehkreuz/Ampel">
+        <meal>
+          <name>Chili Cheese Fritten: Große Portion Steakhouse-Fries, hausgemachtem orientalischem Chili mit veggie.Hack, geriebenem veganem Käse, roten Zwiebeln und Coleslaw</name>
+          <note>Farbstoff</note>
+          <note>Geschmacksverstärker</note>
+          <note>Glutenhaltiges Getreide</note>
+          <note>Plant-based Menü</note>
+          <note>Schwefeldioxid ("SO2") und Sulfite</note>
+          <note>Senf</note>
+          <note>geschwefelt</note>
+          <price role="employee">5.55</price>
+          <price role="other">5.55</price>
+          <price role="student">5.55</price>
+        </meal>
+      </category>
+    </day>
+    <day date="2026-12-18">
+      <category name="Essen II Drehkreuz/Ampel">
+        <meal>
+          <name>Karotte-Hafer-Frikadelle mit Basilikum-Dip, Petersilienkartoffeln und Salat</name>
+          <note>Farbstoff</note>
+          <note>Glutenhaltiges Getreide</note>
+          <note>Laktose</note>
+          <note>Plant-based Menü</note>
+          <note>Schwefeldioxid ("SO2") und Sulfite</note>
+          <note>Senf</note>
+          <note>geschwefelt</note>
+          <price role="employee">5.55</price>
+          <price role="other">5.55</price>
+          <price role="student">5.55</price>
+        </meal>
+      </category>
+      <category name="Essen I Drehkreuz/Ampel">
+        <meal>
+          <name>Paniertes Seelachsfilet mit Basilikum-Dip, Petersilienkartoffeln und Salat</name>
+          <note>Eier und Eierzeugnisse</note>
+          <note>Farbstoff</note>
+          <note>Fisch</note>
+          <note>Glutenhaltiges Getreide</note>
+          <note>Laktose</note>
+          <note>Schwefeldioxid ("SO2") und Sulfite</note>
+          <note>Senf</note>
+          <note>Süßungsmittel</note>
+          <note>geschwefelt</note>
           <price role="employee">5.55</price>
           <price role="other">5.55</price>
           <price role="student">5.55</price>
