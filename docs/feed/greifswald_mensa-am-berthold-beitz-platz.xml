@@ -3,17 +3,36 @@
 <?xml-stylesheet href="https://cdn.jsdelivr.net/npm/om-style@1.0.0/lightgreen.css" type="text/css"?>
 <openmensa version="2.1" xmlns="http://openmensa.org/open-mensa-v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://openmensa.org/open-mensa-v2 http://openmensa.org/open-mensa-v2.xsd">
   <canteen>
-    <day date="2026-12-13">
-      <closed/>
-    </day>
     <day date="2026-12-14">
       <category name="Tellergericht">
+        <meal>
+          <name>ReBowl [Preis pro 100g]: Kartoffelsuppe nach Mecklenburger Art</name>
+          <note>Schweinefleisch</note>
+          <note>Sellerie und daraus hergestellte Erzeugnisse</note>
+          <note>mit Antioxidationsmittel</note>
+          <note>mit Konservierungsstoff</note>
+          <price role="employee">0.88</price>
+          <price role="other">1.32</price>
+          <price role="student">0.50</price>
+        </meal>
+        <meal>
+          <name>ReBowl [Preis pro 100g]: Brühnudeln mit Hühnerfleisch (Gefl,A,C,I)</name>
+          <price role="employee">0.88</price>
+          <price role="other">1.32</price>
+          <price role="student">0.50</price>
+        </meal>
         <meal>
           <name>Kl. Schüssel: Kartoffelsuppe nach Mecklenburger Art</name>
           <note>Schweinefleisch</note>
           <note>Sellerie und daraus hergestellte Erzeugnisse</note>
           <note>mit Antioxidationsmittel</note>
           <note>mit Konservierungsstoff</note>
+          <price role="employee">1.70</price>
+          <price role="other">2.55</price>
+          <price role="student">0.90</price>
+        </meal>
+        <meal>
+          <name>Kl. Schüssel: Brühnudeln mit Hühnerfleisch (Gefl,A,C,I)</name>
           <price role="employee">1.70</price>
           <price role="other">2.55</price>
           <price role="student">0.90</price>
@@ -29,6 +48,12 @@
           <price role="student">1.50</price>
         </meal>
         <meal>
+          <name>Teller: Brühnudeln mit Hühnerfleisch (Gefl,A,C,I)</name>
+          <price role="employee">2.65</price>
+          <price role="other">3.95</price>
+          <price role="student">1.50</price>
+        </meal>
+        <meal>
           <name>Terrine: Kartoffelsuppe nach Mecklenburger Art</name>
           <note>Schweinefleisch</note>
           <note>Sellerie und daraus hergestellte Erzeugnisse</note>
@@ -38,29 +63,11 @@
           <price role="other">5.80</price>
           <price role="student">2.20</price>
         </meal>
-      </category>
-      <category name="Komponente 1">
         <meal>
-          <name>Seelachsfilet in Eihülle  
- mit Kräutersoße</name>
-          <note>Eier und daraus hergestellte Erzeugnisse</note>
-          <note>Fische und daraus hergestellte Erzeugnisse</note>
-          <note>Glutenhaltiges Getreide</note>
-          <note>Milch/Milchzucker (Laktose)</note>
-          <note>Senf und daraus hergestellte Erzeugnisse</note>
-          <price role="employee">3.35</price>
-          <price role="other">4.45</price>
-          <price role="student">2.25</price>
-        </meal>
-      </category>
-      <category name="Komponente 3">
-        <meal>
-          <name>Hähnchenbrustfilet "Cordon Bleu" (1,2,Gefl,G,A) 
- mit Paprikasoße Ungarische Art</name>
-          <note>mit Süßungsmittel</note>
-          <price role="employee">3.35</price>
-          <price role="other">4.45</price>
-          <price role="student">2.25</price>
+          <name>Terrine: Brühnudeln mit Hühnerfleisch (Gefl,A,C,I)</name>
+          <price role="employee">4.30</price>
+          <price role="other">5.80</price>
+          <price role="student">2.20</price>
         </meal>
       </category>
       <category name="Komponente 4">
@@ -73,16 +80,6 @@
           <price role="employee">3.35</price>
           <price role="other">4.45</price>
           <price role="student">2.25</price>
-        </meal>
-      </category>
-      <category name="Vegane Komponente 1">
-        <meal>
-          <name>Nasi Goreng mit planted.chicken [aus Erbsenprotein]</name>
-          <note>Sojabohnen und daraus hergestellte Erzeugnisse</note>
-          <note>mit Antioxidationsmittel</note>
-          <price role="employee">4.65</price>
-          <price role="other">6.30</price>
-          <price role="student">3.00</price>
         </meal>
       </category>
       <category name="Vegane Komponente 2">
@@ -145,27 +142,6 @@
           <price role="other">1.55</price>
           <price role="student">0.65</price>
         </meal>
-        <meal>
-          <name>Gabelspaghetti  
- mit Gemüsefrischkäsesoße</name>
-          <note>Glutenhaltiges Getreide</note>
-          <note>Milch/Milchzucker (Laktose)</note>
-          <price role="employee">4.40</price>
-          <price role="other">6.20</price>
-          <price role="student">2.60</price>
-        </meal>
-        <meal>
-          <name>Gabelspaghetti  
- mit Spinatpesto</name>
-          <note>Eier und daraus hergestellte Erzeugnisse</note>
-          <note>Glutenhaltiges Getreide</note>
-          <note>Milch/Milchzucker (Laktose)</note>
-          <note>Schalenfrüchte und daraus hergestellte Erzeugnisse (Mandeln, Haselnuss usw.)</note>
-          <note>mit Konservierungsstoff</note>
-          <price role="employee">4.40</price>
-          <price role="other">6.20</price>
-          <price role="student">2.60</price>
-        </meal>
       </category>
       <category name="Beilagen - Alle Beilagen sind vegan, sofern nicht anders gekennzeichnet.">
         <meal>
@@ -185,12 +161,6 @@
         </meal>
         <meal>
           <name>Langkorn-Wildreis-Mix</name>
-          <price role="employee">1.30</price>
-          <price role="other">1.80</price>
-          <price role="student">0.80</price>
-        </meal>
-        <meal>
-          <name>Kartoffeln</name>
           <price role="employee">1.30</price>
           <price role="other">1.80</price>
           <price role="student">0.80</price>

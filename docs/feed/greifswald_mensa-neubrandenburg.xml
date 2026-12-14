@@ -3,9 +3,6 @@
 <?xml-stylesheet href="https://cdn.jsdelivr.net/npm/om-style@1.0.0/lightgreen.css" type="text/css"?>
 <openmensa version="2.1" xmlns="http://openmensa.org/open-mensa-v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://openmensa.org/open-mensa-v2 http://openmensa.org/open-mensa-v2.xsd">
   <canteen>
-    <day date="2026-12-13">
-      <closed/>
-    </day>
     <day date="2026-12-14">
       <category name="Komponente 1">
         <meal>
@@ -22,12 +19,13 @@
       </category>
       <category name="Komponente 2">
         <meal>
-          <name>pan. Kotlett  
+          <name>Paniertes Schweinekotelett  
  mit Soße ungarischer Art</name>
           <note>Glutenhaltiges Getreide</note>
           <note>Milch/Milchzucker (Laktose)</note>
           <note>Schweinefleisch</note>
           <note>Senf und daraus hergestellte Erzeugnisse</note>
+          <note>jodiertes Salz</note>
           <note>mit Farbstoff</note>
           <note>mit Süßungsmittel</note>
           <price role="employee">3.35</price>
@@ -35,22 +33,12 @@
           <price role="student">2.25</price>
         </meal>
       </category>
-      <category name="Vegetarische Komponente 1">
-        <meal>
-          <name>Kartoffelgratin mit Broccoli</name>
-          <note>Glutenhaltiges Getreide</note>
-          <note>Milch/Milchzucker (Laktose)</note>
-          <note>jodiertes Salz</note>
-          <price role="employee">3.10</price>
-          <price role="other">4.20</price>
-          <price role="student">2.00</price>
-        </meal>
-      </category>
       <category name="Nudeltheke: Pasta nach Gewicht (pro 100g)">
         <meal>
-          <name>Vegan:Spaghetti mit Gemüsecarbonara mit Paprika und Zucchini</name>
+          <name>Pastateller: Spaghetti mit Gemüsecarbonara mit Paprika und Zucchini [vegan]</name>
           <note>Glutenhaltiges Getreide</note>
           <note>Sojabohnen und daraus hergestellte Erzeugnisse</note>
+          <note>jodiertes Salz</note>
           <price role="employee">1.10</price>
           <price role="other">1.55</price>
           <price role="student">0.65</price>
@@ -58,7 +46,15 @@
       </category>
       <category name="Beilagen">
         <meal>
-          <name>Basmatireis</name>
+          <name>Reis</name>
+          <note>jodiertes Salz</note>
+          <price role="employee">1.30</price>
+          <price role="other">1.80</price>
+          <price role="student">0.80</price>
+        </meal>
+        <meal>
+          <name>Laugenstange</name>
+          <note>Glutenhaltiges Getreide</note>
           <note>jodiertes Salz</note>
           <price role="employee">1.30</price>
           <price role="other">1.80</price>
@@ -97,7 +93,7 @@
     <day date="2026-12-15">
       <category name="Tellergericht">
         <meal>
-          <name>Vegan:4 Kartoffelpuffer mit Apfelmus</name>
+          <name>4 Kartoffelpuffer mit Apfelmus [vegan]</name>
           <note>mit Antioxidationsmittel</note>
           <price role="employee">3.45</price>
           <price role="other">5.10</price>
@@ -137,7 +133,7 @@
       <category name="Vegane Komponente 2">
         <meal>
           <name>Frikadelle [aus Weizenprotein]  
- Rahm - Gemüse Sauce</name>
+ mit Rahmgemüsesoße</name>
           <note>Glutenhaltiges Getreide</note>
           <note>Senf und daraus hergestellte Erzeugnisse</note>
           <note>Sojabohnen und daraus hergestellte Erzeugnisse</note>
@@ -150,7 +146,7 @@
       <category name="Vegetarische Komponente 1">
         <meal>
           <name>Kichererbsenbällen mit Humus</name>
-          <note>Sesamsamen und daraus hergestellte Erzeugnisse</note>
+          <note>jodiertes Salz</note>
           <price role="employee">3.35</price>
           <price role="other">4.45</price>
           <price role="student">2.25</price>
@@ -191,16 +187,15 @@
       </category>
       <category name="Gemüse">
         <meal>
-          <name>Rotkohl</name>
-          <note>jodiertes Salz</note>
-          <note>mit Antioxidationsmittel</note>
-          <price role="employee">1.30</price>
-          <price role="other">1.80</price>
-          <price role="student">0.80</price>
-        </meal>
-        <meal>
           <name>Schwarzwurzel</name>
           <note>Glutenhaltiges Getreide</note>
+          <price role="employee">1.50</price>
+          <price role="other">2.00</price>
+          <price role="student">1.00</price>
+        </meal>
+        <meal>
+          <name>Rosenkohl</name>
+          <note>jodiertes Salz</note>
           <price role="employee">1.50</price>
           <price role="other">2.00</price>
           <price role="student">1.00</price>
@@ -215,7 +210,7 @@
     <day date="2026-12-16">
       <category name="Tellergericht">
         <meal>
-          <name>Soljanka, Teller</name>
+          <name>Teller: Soljanka</name>
           <note>Milch/Milchzucker (Laktose)</note>
           <note>Schweinefleisch</note>
           <note>Sellerie und daraus hergestellte Erzeugnisse</note>
@@ -230,7 +225,7 @@
           <price role="student">1.50</price>
         </meal>
         <meal>
-          <name>Soljanka, Terrine</name>
+          <name>Terrine: Soljanka</name>
           <note>Milch/Milchzucker (Laktose)</note>
           <note>Schweinefleisch</note>
           <note>Sellerie und daraus hergestellte Erzeugnisse</note>
@@ -262,7 +257,7 @@
       </category>
       <category name="Vegane Komponente 1">
         <meal>
-          <name>Linsen-Dal</name>
+          <name>Rotes Linsen-Dal [persisches Curry]</name>
           <note>Glutenhaltiges Getreide</note>
           <note>jodiertes Salz</note>
           <price role="employee">3.10</price>
@@ -272,8 +267,8 @@
       </category>
       <category name="Nudeltheke: Pasta nach Gewicht (pro 100g)">
         <meal>
-          <name>Tortelini mit Spinat - Käsefüllung  
- Basilikum - Tomatensoße</name>
+          <name>Pastateller: Tortelini mit Spinat-Käsefüllung  
+ und Basilikum-Tomatensoße</name>
           <note>Eier und daraus hergestellte Erzeugnisse</note>
           <note>Glutenhaltiges Getreide</note>
           <note>Milch/Milchzucker (Laktose)</note>
@@ -334,16 +329,13 @@
     <day date="2026-12-17">
       <category name="Tellergericht">
         <meal>
-          <name>Kartoffelsuppe mit Geflügelwiener</name>
-          <note>Sellerie und daraus hergestellte Erzeugnisse</note>
-          <note>geschwefelt</note>
-          <note>jodiertes Salz</note>
+          <name>Teller: Kartoffelsuppe mit Geflügelwiener (2,3,5,7,9,Gefl,I)</name>
           <price role="employee">2.60</price>
           <price role="other">3.65</price>
           <price role="student">1.50</price>
         </meal>
         <meal>
-          <name>Kartoffelsuppe mit Geflügelwiener Terrine (2,3,5,7,9,Gefl,G,A,F,I,L)</name>
+          <name>Terrine: Kartoffelsuppe mit Geflügelwiener (2,3,5,7,9,Gefl,I)</name>
           <price role="employee">3.75</price>
           <price role="other">5.10</price>
           <price role="student">2.20</price>
@@ -367,11 +359,10 @@
       </category>
       <category name="Vegetarische Komponente 1">
         <meal>
-          <name>Knuper- Gemüse-Nuggets  
+          <name>Knuper-Gemüse-Nuggets  
  mit Paprikaquark</name>
           <note>Glutenhaltiges Getreide</note>
           <note>Milch/Milchzucker (Laktose)</note>
-          <note>jodiertes Salz</note>
           <price role="employee">0.00</price>
           <price role="other">0.00</price>
           <price role="student">0.00</price>
@@ -436,7 +427,7 @@
     <day date="2026-12-18">
       <category name="Tellergericht">
         <meal>
-          <name>Kartoffel-Kürbis-Creme-Suppe, Teller</name>
+          <name>Teller: Kartoffel-Kürbis-Creme-Suppe</name>
           <note>Glutenhaltiges Getreide</note>
           <note>Sojabohnen und daraus hergestellte Erzeugnisse</note>
           <note>geschwefelt</note>
@@ -456,7 +447,7 @@
           <price role="student">1.80</price>
         </meal>
         <meal>
-          <name>Kartoffel-Kürbis-Creme-Suppe, Terrine</name>
+          <name>Terrine: Kartoffel-Kürbis-Creme-Suppe</name>
           <note>Glutenhaltiges Getreide</note>
           <note>Sojabohnen und daraus hergestellte Erzeugnisse</note>
           <note>geschwefelt</note>
@@ -469,7 +460,7 @@
       <category name="Komponente 2">
         <meal>
           <name>Schweinelachsschnitzel  
- Paprikasoße ungarische Art</name>
+ mit Paprikasoße ungarische Art</name>
           <note>Eier und daraus hergestellte Erzeugnisse</note>
           <note>Glutenhaltiges Getreide</note>
           <note>Milch/Milchzucker (Laktose)</note>
