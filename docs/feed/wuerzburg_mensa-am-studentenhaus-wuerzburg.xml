@@ -6,6 +6,14 @@
     <day date="2026-12-16">
       <category name="Fleischlos">
         <meal>
+          <name>Kartoffelrahmsüppchen</name>
+          <note>Milch (einschließlich Lactose)</note>
+          <note>Sellerie</note>
+          <price role="employee">1.60</price>
+          <price role="other">1.80</price>
+          <price role="student">1.50</price>
+        </meal>
+        <meal>
           <name>Champignoncremesuppe</name>
           <note>Gerste</note>
           <note>Milch (einschließlich Lactose)</note>
@@ -16,15 +24,6 @@
           <price role="employee">1.60</price>
           <price role="other">1.80</price>
           <price role="student">1.50</price>
-        </meal>
-        <meal>
-          <name>Milchreis mit Zimt &amp; Zucker, dazu Zimtpflaumen</name>
-          <note>Milch (einschließlich Lactose)</note>
-          <note>Schwefeldioxid und Sulfite</note>
-          <note>mit Antioxidationsmittel</note>
-          <price role="employee">4.15</price>
-          <price role="other">5.10</price>
-          <price role="student">2.80</price>
         </meal>
         <meal>
           <name>Linsentaler an Humus-Dip mit gebackenen Criss Cuts - Gitterkartoffeln</name>
@@ -43,47 +42,36 @@
       </category>
       <category name="Vegan">
         <meal>
-          <name>"Hot and Spicy" - Quinoa Chili Burger mit feurigen Jalapeños und Salsadip</name>
-          <note>Gerste</note>
-          <note>Schwefeldioxid und Sulfite</note>
-          <note>Sellerie</note>
-          <note>Senf</note>
+          <name>Quinoa Chili Bratling mit Super Crunch Pommes frites</name>
           <note>Weizen</note>
           <note>glutenhaltiges Getreide</note>
-          <note>mit Farbstoff</note>
-          <note>mit Süßungsmittel</note>
-          <price role="employee">5.20</price>
-          <price role="other">6.15</price>
-          <price role="student">3.80</price>
-        </meal>
-      </category>
-      <category name="Schwein">
-        <meal>
-          <name>Cordon bleu vom Schwein dazu Super Crunch Pommes frites</name>
-          <note>Milch (einschließlich Lactose)</note>
-          <note>Schwein</note>
-          <note>Weizen</note>
-          <note>glutenhaltiges Getreide</note>
-          <note>konserviert</note>
-          <note>mit Antioxidationsmittel</note>
-          <price role="employee">5.90</price>
-          <price role="other">6.85</price>
-          <price role="student">4.45</price>
+          <price role="employee">4.15</price>
+          <price role="other">5.10</price>
+          <price role="student">2.80</price>
         </meal>
       </category>
       <category name="Gefluegel">
         <meal>
-          <name>Gebratenes Barberie Entenbrustfilet mit Mandelbrokkoli dazu Kartoffelrösti</name>
+          <name>Hähnchenschnitzel "Wiener Art" mit Kartoffelsalat</name>
           <note>Geflügel</note>
-          <note>Mandeln</note>
-          <note>Milch (einschließlich Lactose)</note>
-          <note>Schalenfrüchte</note>
+          <note>Gerste</note>
           <note>Weizen</note>
           <note>glutenhaltiges Getreide</note>
+          <note>konserviert</note>
           <note>mit Farbstoff</note>
-          <price role="employee">8.35</price>
-          <price role="other">9.30</price>
-          <price role="student">6.80</price>
+          <price role="employee">6.30</price>
+          <price role="other">7.25</price>
+          <price role="student">4.85</price>
+        </meal>
+        <meal>
+          <name>Hähnchenschnitzel "Wiener Art" mit Super Crunch Pommes frites</name>
+          <note>Geflügel</note>
+          <note>Gerste</note>
+          <note>Weizen</note>
+          <note>glutenhaltiges Getreide</note>
+          <price role="employee">6.30</price>
+          <price role="other">7.25</price>
+          <price role="student">4.85</price>
         </meal>
       </category>
     </day>
@@ -98,6 +86,28 @@
           <price role="student">1.50</price>
         </meal>
         <meal>
+          <name>Tortelloni "Quinoa" mit veganer Kürbiscreme Soße</name>
+          <note>Hafer</note>
+          <note>Weizen</note>
+          <note>glutenhaltiges Getreide</note>
+          <note>mit Farbstoff</note>
+          <price role="employee">5.20</price>
+          <price role="other">6.15</price>
+          <price role="student">3.80</price>
+        </meal>
+        <meal>
+          <name>Tortelloni "Verdure Mediterraneo" mit veganer Kürbiscreme Soße</name>
+          <note>Gerste</note>
+          <note>Hafer</note>
+          <note>Sellerie</note>
+          <note>Weizen</note>
+          <note>glutenhaltiges Getreide</note>
+          <note>mit Farbstoff</note>
+          <price role="employee">5.20</price>
+          <price role="other">6.15</price>
+          <price role="student">3.80</price>
+        </meal>
+        <meal>
           <name>Zweierlei Germknödel gefüllt mit Kirschen und Pflaumenmus, dazu vegane Bourbon Vanillesoße Zwetschgenröster</name>
           <note>Hafer</note>
           <note>Schwefeldioxid und Sulfite</note>
@@ -108,6 +118,50 @@
           <price role="employee">5.20</price>
           <price role="other">6.15</price>
           <price role="student">3.80</price>
+        </meal>
+      </category>
+      <category name="Gefluegel">
+        <meal>
+          <name>Hähnchenschnitzel "Wiener Art" mit Super Crunch Pommes frites</name>
+          <note>Geflügel</note>
+          <note>Gerste</note>
+          <note>Weizen</note>
+          <note>glutenhaltiges Getreide</note>
+          <price role="employee">6.30</price>
+          <price role="other">7.25</price>
+          <price role="student">4.85</price>
+        </meal>
+        <meal>
+          <name>Hähnchenschnitzel "Wiener Art" mit Kartoffelsalat</name>
+          <note>Geflügel</note>
+          <note>Gerste</note>
+          <note>Weizen</note>
+          <note>glutenhaltiges Getreide</note>
+          <note>konserviert</note>
+          <note>mit Farbstoff</note>
+          <price role="employee">6.30</price>
+          <price role="other">7.25</price>
+          <price role="student">4.85</price>
+        </meal>
+      </category>
+      <category name="Fleischlos">
+        <meal>
+          <name>Gebackenes Gemüseschnitzel auf Blattspinat mit Dampfkartoffeln</name>
+          <note>Knoblauch</note>
+          <note>Weizen</note>
+          <note>glutenhaltiges Getreide</note>
+          <note>mit Farbstoff</note>
+          <price role="employee">5.50</price>
+          <price role="other">6.45</price>
+          <price role="student">4.10</price>
+        </meal>
+        <meal>
+          <name>Gebackener Kürbis-Chiasamenröstling auf Blattspinat mit Dampfkartoffeln</name>
+          <note>Knoblauch</note>
+          <note>mit Farbstoff</note>
+          <price role="employee">5.50</price>
+          <price role="other">6.45</price>
+          <price role="student">4.10</price>
         </meal>
       </category>
       <category name="Schwein">
@@ -132,18 +186,21 @@
           <price role="student">4.85</price>
         </meal>
       </category>
-      <category name="Fleischlos">
+      <category name="Wild">
         <meal>
-          <name>Gebackener Kürbis Chiasamenröstling mit Blattspinat in Rahm dazu Gnocchi aus der Pfanne</name>
-          <note>Knoblauch</note>
+          <name>Hirschgulasch in Rotwein-Preiselbeerrahmsoße, dazu Eierknöpfle aus der Pfanne</name>
+          <note>Eier</note>
           <note>Milch (einschließlich Lactose)</note>
+          <note>Rind/Kalb</note>
           <note>Schwefeldioxid und Sulfite</note>
+          <note>Sellerie</note>
           <note>Weizen</note>
+          <note>Wild</note>
           <note>glutenhaltiges Getreide</note>
           <note>mit Farbstoff</note>
-          <price role="employee">5.50</price>
-          <price role="other">6.45</price>
-          <price role="student">4.10</price>
+          <price role="employee">8.35</price>
+          <price role="other">9.30</price>
+          <price role="student">6.80</price>
         </meal>
       </category>
     </day>
@@ -176,22 +233,6 @@
           <price role="employee">5.00</price>
           <price role="other">5.95</price>
           <price role="student">3.65</price>
-        </meal>
-      </category>
-      <category name="Vegan">
-        <meal>
-          <name>Vegane Bratwurst vom Grill mit Soße, dazu buntes Karottengemüse an hausgemachtem Kartoffel - Pastinakenpüree</name>
-          <note>Gerste</note>
-          <note>Hafer</note>
-          <note>Schwefeldioxid und Sulfite</note>
-          <note>Sellerie</note>
-          <note>Senf</note>
-          <note>Weizen</note>
-          <note>glutenhaltiges Getreide</note>
-          <note>mit Farbstoff</note>
-          <price role="employee">5.20</price>
-          <price role="other">6.15</price>
-          <price role="student">3.80</price>
         </meal>
       </category>
     </day>
