@@ -30,6 +30,18 @@
           <price role="student">0.65</price>
         </meal>
         <meal>
+          <name>Dessertbecher Vegan</name>
+          <note>Enthält Gelatine</note>
+          <note>Enthält Hafer Gluten</note>
+          <note>Enthält Laktose</note>
+          <note>Enthält Milch</note>
+          <note>Enthält Weizen Gluten</note>
+          <note>Vegan</note>
+          <price role="employee">1.30</price>
+          <price role="other">0.00</price>
+          <price role="student">0.75</price>
+        </meal>
+        <meal>
           <name>Dessertbecher verschiedene Sorten</name>
           <note>Enthält Gelatine</note>
           <note>Enthält Hafer Gluten</note>
@@ -40,18 +52,6 @@
           <price role="employee">1.10</price>
           <price role="other">0.00</price>
           <price role="student">0.65</price>
-        </meal>
-        <meal>
-          <name>Dessertbecher Vegan</name>
-          <note>Enthält Gelatine</note>
-          <note>Enthält Hafer Gluten</note>
-          <note>Enthält Laktose</note>
-          <note>Enthält Milch</note>
-          <note>Enthält Weizen Gluten</note>
-          <note>Vegan</note>
-          <price role="employee">0.00</price>
-          <price role="other">0.00</price>
-          <price role="student">0.75</price>
         </meal>
         <meal>
           <name>gebratene Champignons</name>
@@ -131,7 +131,7 @@
           <note>Enthält Milch</note>
           <note>Enthält Weizen Gluten</note>
           <note>Vegan</note>
-          <price role="employee">0.00</price>
+          <price role="employee">1.30</price>
           <price role="other">0.00</price>
           <price role="student">0.75</price>
         </meal>
@@ -229,7 +229,7 @@
           <note>Enthält Milch</note>
           <note>Enthält Weizen Gluten</note>
           <note>Vegan</note>
-          <price role="employee">0.00</price>
+          <price role="employee">1.30</price>
           <price role="other">0.00</price>
           <price role="student">0.75</price>
         </meal>
@@ -321,7 +321,7 @@
           <note>Enthält Milch</note>
           <note>Enthält Weizen Gluten</note>
           <note>Vegan</note>
-          <price role="employee">0.00</price>
+          <price role="employee">1.30</price>
           <price role="other">0.00</price>
           <price role="student">0.75</price>
         </meal>
@@ -399,7 +399,7 @@
           <note>Enthält Milch</note>
           <note>Enthält Weizen Gluten</note>
           <note>Vegan</note>
-          <price role="employee">0.00</price>
+          <price role="employee">1.30</price>
           <price role="other">0.00</price>
           <price role="student">0.75</price>
         </meal>
@@ -438,6 +438,18 @@
           <price role="student">0.25</price>
         </meal>
       </category>
+      <category name="1 - Vegan/vegetarisch">
+        <meal>
+          <name>Kartoffel-Minzsuppe, Kaiserbrötchen</name>
+          <note>Enthält Gluten</note>
+          <note>Enthält Sellerie</note>
+          <note>Enthält Soja</note>
+          <note>Vegan</note>
+          <price role="employee">2.75</price>
+          <price role="other">0.00</price>
+          <price role="student">1.60</price>
+        </meal>
+      </category>
       <category name="Fisch">
         <meal>
           <name>Seelachsfilet im Sesammantel, Teriyakisauce</name>
@@ -454,7 +466,7 @@
       </category>
       <category name="Vegan/vegetarisch">
         <meal>
-          <name>Spaghetti, Carbonara</name>
+          <name>Spaghetti, Tomaten-Spinat-Pilzsoße</name>
           <note>Enthält Gluten</note>
           <note>Enthält Soja</note>
           <note>Enthält Weizen Gluten</note>
@@ -503,14 +515,14 @@
           <note>Enthält Milch</note>
           <note>Enthält Weizen Gluten</note>
           <note>Vegan</note>
-          <price role="employee">0.00</price>
+          <price role="employee">1.30</price>
           <price role="other">0.00</price>
           <price role="student">0.75</price>
         </meal>
         <meal>
           <name>Kichererbsenreis</name>
           <note>Vegan</note>
-          <price role="employee">0.75</price>
+          <price role="employee">0.60</price>
           <price role="other">0.00</price>
           <price role="student">0.35</price>
         </meal>
@@ -523,26 +535,37 @@
           <price role="student">0.50</price>
         </meal>
       </category>
+      <category name="Vegan/vegetarisch">
+        <meal>
+          <name>Gnocchipfanne mit Kürbis und Pilzragout</name>
+          <note>Enthält Gluten</note>
+          <note>Enthält Soja</note>
+          <note>Enthält Weizen Gluten</note>
+          <note>Vegan</note>
+          <price role="employee">6.15</price>
+          <price role="other">0.00</price>
+          <price role="student">3.60</price>
+        </meal>
+        <meal>
+          <name>Indischer Spinat</name>
+          <note>Enthält Soja</note>
+          <note>Vegan</note>
+          <price role="employee">2.55</price>
+          <price role="other">0.00</price>
+          <price role="student">1.50</price>
+        </meal>
+      </category>
       <category name="Fleisch">
         <meal>
-          <name>Hackbällchen, Bratensauce</name>
-          <note>Enthält Senf</note>
-          <note>Mit Farbstoff</note>
+          <name>griechische Hackrolle, Knoblauchsoße</name>
+          <note>Enthält Hafer Gluten</note>
+          <note>Enthält Schalenfrüchte Mandeln</note>
+          <note>Mit Antioxidationsmittel</note>
           <note>mit Rind</note>
           <note>mit Schwein</note>
           <price role="employee">4.20</price>
           <price role="other">0.00</price>
           <price role="student">2.45</price>
-        </meal>
-      </category>
-      <category name="Vegan/vegetarisch">
-        <meal>
-          <name>Indischer Spinat</name>
-          <note>Enthält Soja</note>
-          <note>Vegan</note>
-          <price role="employee">3.25</price>
-          <price role="other">0.00</price>
-          <price role="student">1.50</price>
         </meal>
       </category>
     </day>
@@ -559,6 +582,18 @@
           <price role="student">0.65</price>
         </meal>
         <meal>
+          <name>Dessertbecher Vegan</name>
+          <note>Enthält Gelatine</note>
+          <note>Enthält Hafer Gluten</note>
+          <note>Enthält Laktose</note>
+          <note>Enthält Milch</note>
+          <note>Enthält Weizen Gluten</note>
+          <note>Vegan</note>
+          <price role="employee">1.30</price>
+          <price role="other">0.00</price>
+          <price role="student">0.75</price>
+        </meal>
+        <meal>
           <name>Dessertbecher verschiedene Sorten</name>
           <note>Enthält Gelatine</note>
           <note>Enthält Hafer Gluten</note>
@@ -569,18 +604,6 @@
           <price role="employee">1.10</price>
           <price role="other">0.00</price>
           <price role="student">0.65</price>
-        </meal>
-        <meal>
-          <name>Dessertbecher Vegan</name>
-          <note>Enthält Gelatine</note>
-          <note>Enthält Hafer Gluten</note>
-          <note>Enthält Laktose</note>
-          <note>Enthält Milch</note>
-          <note>Enthält Weizen Gluten</note>
-          <note>Vegan</note>
-          <price role="employee">0.00</price>
-          <price role="other">0.00</price>
-          <price role="student">0.75</price>
         </meal>
         <meal>
           <name>Twister Pommes</name>
@@ -605,7 +628,7 @@
         <meal>
           <name>Vegane Bratwurst, mit Currysauce</name>
           <note>Vegan</note>
-          <price role="employee">4.55</price>
+          <price role="employee">3.55</price>
           <price role="other">0.00</price>
           <price role="student">2.10</price>
         </meal>
