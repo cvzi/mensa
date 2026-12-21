@@ -4,12 +4,13 @@
 <openmensa version="2.1" xmlns="http://openmensa.org/open-mensa-v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://openmensa.org/open-mensa-v2 http://openmensa.org/open-mensa-v2.xsd">
   <canteen>
     <day date="2026-12-21">
-      <category name="Mensa">
+      <category name="Fleischlos">
         <meal>
-          <name>Silvanerrahmsüppchen</name>
-          <note>Alkohol</note>
+          <name>Brokkolicremesuppe mit gerösteten Mandeln</name>
           <note>Gerste</note>
+          <note>Mandeln</note>
           <note>Milch (einschließlich Lactose)</note>
+          <note>Schalenfrüchte</note>
           <note>Sellerie</note>
           <note>Weizen</note>
           <note>glutenhaltiges Getreide</note>
@@ -18,17 +19,6 @@
           <price role="other">1.80</price>
           <price role="student">1.50</price>
         </meal>
-      </category>
-      <category name="Vegan">
-        <meal>
-          <name>Riesenrösti "Italia"</name>
-          <note>Knoblauch</note>
-          <price role="employee">5.20</price>
-          <price role="other">6.15</price>
-          <price role="student">3.80</price>
-        </meal>
-      </category>
-      <category name="Fleischlos">
         <meal>
           <name>Country Wedges mit hausgemachtem Kräuterquark</name>
           <note>Knoblauch</note>
@@ -54,9 +44,18 @@
           <price role="student">3.80</price>
         </meal>
       </category>
+      <category name="Vegan">
+        <meal>
+          <name>Riesenrösti "Italia"</name>
+          <note>Knoblauch</note>
+          <price role="employee">5.20</price>
+          <price role="other">6.15</price>
+          <price role="student">3.80</price>
+        </meal>
+      </category>
       <category name="Gefluegel">
         <meal>
-          <name>Gegrilltes frisches Maishähnchenbrustfilet mit Steinpilzrahmsoße dazu Spätzle</name>
+          <name>Gegrilltes Hähnchenbrustfilet mit Steinpilzrahmsoße dazu Spätzle</name>
           <note>Eier</note>
           <note>Geflügel</note>
           <note>Gerste</note>
