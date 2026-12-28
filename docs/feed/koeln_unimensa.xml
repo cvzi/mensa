@@ -3,26 +3,34 @@
 <?xml-stylesheet href="https://cdn.jsdelivr.net/npm/om-style@1.0.0/lightgreen.css" type="text/css"?>
 <openmensa version="2.1" xmlns="http://openmensa.org/open-mensa-v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://openmensa.org/open-mensa-v2 http://openmensa.org/open-mensa-v2.xsd">
   <canteen>
-    <day date="2026-12-21">
-      <category name="EG Nord 11.30 - 14.30 Uhr - Vegan/vegetarisch">
+    <day date="2026-12-28">
+      <closed/>
+    </day>
+    <day date="2026-12-29">
+      <closed/>
+    </day>
+    <day date="2026-12-30">
+      <closed/>
+    </day>
+    <day date="2026-12-31">
+      <closed/>
+    </day>
+    <day date="2027-01-01">
+      <closed/>
+    </day>
+    <day date="2027-01-02">
+      <closed/>
+    </day>
+    <day date="2027-01-03">
+      <closed/>
+    </day>
+    <day date="2027-01-04">
+      <category name="MG Nord 11.30 - 14.30 Uhr - Vegan/vegetarisch">
         <meal>
-          <name>2 Karotten Knusperstick in Sesampanade, Tahini-Mayo</name>
-          <note>Enthält Gluten</note>
-          <note>Enthält Senf</note>
-          <note>Enthält Sesamsamen</note>
-          <note>Enthält Weizen Gluten</note>
-          <note>Mit Farbstoff</note>
-          <note>Mit Konservierungsstoff</note>
-          <note>Vegan</note>
-          <price role="employee">3.55</price>
-          <price role="other">0.00</price>
-          <price role="student">2.10</price>
-        </meal>
-        <meal>
-          <name>Feuertopf, Brötchen</name>
+          <name>Feuertopf, Kaiserbrötchen</name>
           <note>Enthält Gluten</note>
           <note>Vegan</note>
-          <price role="employee">1.80</price>
+          <price role="employee">2.30</price>
           <price role="other">0.00</price>
           <price role="student">1.05</price>
         </meal>
@@ -46,32 +54,19 @@
           <note>Mit Antioxidationsmittel</note>
           <note>Mit Farbstoff</note>
           <note>Mit Konservierungsstoff</note>
-          <price role="employee">0.97</price>
-          <price role="other">1.07</price>
+          <price role="employee">1.00</price>
+          <price role="other">2.99</price>
           <price role="student">0.79</price>
         </meal>
       </category>
-      <category name="Beilagen">
+      <category name="EG Nord 11.30 - 14.30 Uhr - Vegan/vegetarisch">
         <meal>
-          <name>Dessertbecher verschiedene Sorten</name>
-          <note>Enthält Gelatine</note>
-          <note>Enthält Hafer Gluten</note>
-          <note>Enthält Laktose</note>
-          <note>Enthält Milch</note>
-          <note>Enthält Weizen Gluten</note>
-          <price role="employee">1.10</price>
+          <name>Indischer Spinat</name>
+          <note>Enthält Soja</note>
+          <note>Vegan</note>
+          <price role="employee">3.25</price>
           <price role="other">0.00</price>
-          <price role="student">0.65</price>
-        </meal>
-      </category>
-      <category name="EG Nord 11.30 - 14.30 Uhr - Fleisch">
-        <meal>
-          <name>Fruchtiges Hähnchen-Kokoscurry</name>
-          <note>Enthält Krebstiere (Schalen-/ Krusten-/Weichtiere)</note>
-          <note>mit Gefluegel</note>
-          <price role="employee">3.00</price>
-          <price role="other">0.00</price>
-          <price role="student">1.75</price>
+          <price role="student">1.50</price>
         </meal>
       </category>
       <category name="EG Nord 11.30 - 14.30 Uhr - Beilagen">
@@ -83,6 +78,14 @@
           <price role="student">0.35</price>
         </meal>
         <meal>
+          <name>Kirschgrütze</name>
+          <note>Enthält Schalenfrüchte Haselnuss</note>
+          <note>Vegan</note>
+          <price role="employee">1.50</price>
+          <price role="other">0.00</price>
+          <price role="student">0.70</price>
+        </meal>
+        <meal>
           <name>Mischgemüse</name>
           <note>Vegan</note>
           <price role="employee">1.00</price>
@@ -90,11 +93,23 @@
           <price role="student">0.45</price>
         </meal>
         <meal>
-          <name>Pommes Wedges</name>
+          <name>Müsliquark</name>
+          <note>Enthält Gluten</note>
+          <note>Enthält Hafer Gluten</note>
+          <note>Enthält Laktose</note>
+          <note>Enthält Milch</note>
+          <note>Enthält Schalenfrüchte Haselnuss</note>
           <note>Vegan</note>
-          <price role="employee">1.20</price>
+          <price role="employee">1.40</price>
           <price role="other">0.00</price>
-          <price role="student">0.55</price>
+          <price role="student">0.65</price>
+        </meal>
+        <meal>
+          <name>Pommes frites</name>
+          <note>Vegan</note>
+          <price role="employee">0.85</price>
+          <price role="other">0.00</price>
+          <price role="student">0.40</price>
         </meal>
         <meal>
           <name>Beilagensalat Standard</name>
@@ -106,16 +121,45 @@
           <price role="other">0.00</price>
           <price role="student">0.65</price>
         </meal>
+        <meal>
+          <name>Schokoladenpudding, Dessert Topping</name>
+          <note>Enthält Schalenfrüchte Haselnuss</note>
+          <note>Enthält Soja</note>
+          <note>Vegan</note>
+          <price role="employee">1.50</price>
+          <price role="other">0.00</price>
+          <price role="student">0.70</price>
+        </meal>
+      </category>
+      <category name="MG Nord 11.30 - 14.30 Uhr - Fleisch">
+        <meal>
+          <name>Putenschnitzel, Paprikarahmsauce</name>
+          <note>Enthält Gluten</note>
+          <note>Enthält Laktose</note>
+          <note>Enthält Milch</note>
+          <note>mit Geflügel</note>
+          <price role="employee">6.20</price>
+          <price role="other">0.00</price>
+          <price role="student">2.85</price>
+        </meal>
+      </category>
+      <category name="Speiseplan">
+        <meal>
+          <name>Tagesrestproduktion</name>
+          <price role="employee">0.80</price>
+          <price role="other">2.80</price>
+          <price role="student">0.60</price>
+        </meal>
       </category>
     </day>
-    <day date="2026-12-22">
-      <category name="EG Nord 11.30 - 14.30 Uhr - Vegan/vegetarisch">
+    <day date="2027-01-05">
+      <category name="MG Nord 11.30 - 14.30 Uhr - Vegan/vegetarisch">
         <meal>
-          <name>Bunte Zucchinicremesuppe, Brötchen</name>
+          <name>Bunte Zucchinicremesuppe, Kaiserbrötchen</name>
           <note>Enthält Gluten</note>
           <note>Enthält Soja</note>
           <note>Vegan</note>
-          <price role="employee">2.40</price>
+          <price role="employee">3.05</price>
           <price role="other">0.00</price>
           <price role="student">1.40</price>
         </meal>
@@ -139,22 +183,22 @@
           <note>Mit Antioxidationsmittel</note>
           <note>Mit Farbstoff</note>
           <note>Mit Konservierungsstoff</note>
-          <price role="employee">0.97</price>
-          <price role="other">1.07</price>
+          <price role="employee">1.00</price>
+          <price role="other">2.99</price>
           <price role="student">0.79</price>
         </meal>
       </category>
       <category name="EG Nord 11.30 - 14.30 Uhr - Beilagen">
         <meal>
-          <name>Dessertbecher verschiedene Sorten</name>
-          <note>Enthält Gelatine</note>
-          <note>Enthält Hafer Gluten</note>
-          <note>Enthält Laktose</note>
-          <note>Enthält Milch</note>
+          <name>Grießpudding, Dessert Topping</name>
+          <note>Enthält Gluten</note>
+          <note>Enthält Schalenfrüchte Haselnuss</note>
+          <note>Enthält Soja</note>
           <note>Enthält Weizen Gluten</note>
-          <price role="employee">1.10</price>
+          <note>Vegan</note>
+          <price role="employee">1.00</price>
           <price role="other">0.00</price>
-          <price role="student">0.65</price>
+          <price role="student">0.45</price>
         </meal>
         <meal>
           <name>Grüne Bohnen</name>
@@ -164,31 +208,447 @@
           <price role="student">0.30</price>
         </meal>
         <meal>
-          <name>Müsliquark 11,11h</name>
+          <name>Kirschquark</name>
           <note>Enthält Laktose</note>
           <note>Enthält Milch</note>
           <note>Enthält Schalenfrüchte Haselnuss</note>
           <note>Vegetarisch</note>
-          <price role="employee">0.95</price>
+          <price role="employee">1.50</price>
           <price role="other">0.00</price>
           <price role="student">0.70</price>
         </meal>
         <meal>
-          <name>Müsliquark</name>
+          <name>Mango - Pfirsich Grütze</name>
+          <note>Enthält Schalenfrüchte Haselnuss</note>
+          <note>Vegan</note>
+          <price role="employee">1.30</price>
+          <price role="other">0.00</price>
+          <price role="student">0.60</price>
+        </meal>
+        <meal>
+          <name>Pommes Wedges</name>
+          <note>Vegan</note>
+          <price role="employee">1.20</price>
+          <price role="other">0.00</price>
+          <price role="student">0.55</price>
+        </meal>
+        <meal>
+          <name>Reis</name>
+          <note>Vegan</note>
+          <price role="employee">0.45</price>
+          <price role="other">0.00</price>
+          <price role="student">0.20</price>
+        </meal>
+        <meal>
+          <name>Beilagensalat Standard</name>
+          <note>Enthält Eier</note>
+          <note>Enthält Sellerie</note>
+          <note>Enthält Senf</note>
+          <note>Vegan</note>
+          <price role="employee">1.40</price>
+          <price role="other">0.00</price>
+          <price role="student">0.65</price>
+        </meal>
+      </category>
+      <category name="MG Nord 11.30 - 14.30 Uhr - Fleisch">
+        <meal>
+          <name>Hähnchengeschnetzeltes Süß-Sauer</name>
           <note>Enthält Gluten</note>
-          <note>Enthält Hafer Gluten</note>
+          <note>Enthält Soja</note>
+          <note>Mit Antioxidationsmittel</note>
+          <note>Mit Farbstoff</note>
+          <note>Mit Geschmacksverstärker</note>
+          <note>Mit Konservierungsstoff</note>
+          <note>mit Geflügel</note>
+          <price role="employee">5.00</price>
+          <price role="other">0.00</price>
+          <price role="student">2.30</price>
+        </meal>
+      </category>
+      <category name="Speiseplan">
+        <meal>
+          <name>Tagesrestproduktion</name>
+          <price role="employee">0.80</price>
+          <price role="other">2.80</price>
+          <price role="student">0.60</price>
+        </meal>
+      </category>
+      <category name="EG Nord 11.30 - 14.30 Uhr - Vegan/vegetarisch">
+        <meal>
+          <name>Vegane Bratwurst, mit Currysauce</name>
+          <note>Vegan</note>
+          <price role="employee">4.55</price>
+          <price role="other">0.00</price>
+          <price role="student">2.10</price>
+        </meal>
+      </category>
+    </day>
+    <day date="2027-01-06">
+      <category name="EG Nord 11.30 - 14.30 Uhr - Beilagen">
+        <meal>
+          <name>China Wok- Gemüse</name>
+          <note>Mit Antioxidationsmittel</note>
+          <note>Vegan</note>
+          <price role="employee">0.00</price>
+          <price role="other">0.00</price>
+          <price role="student">0.00</price>
+        </meal>
+        <meal>
+          <name>Erdbeer Rhabarbar Grütze</name>
+          <note>Vegan</note>
+          <price role="employee">1.30</price>
+          <price role="other">0.00</price>
+          <price role="student">0.60</price>
+        </meal>
+        <meal>
+          <name>Karamell Pudding, Dessert Topping</name>
           <note>Enthält Laktose</note>
           <note>Enthält Milch</note>
           <note>Enthält Schalenfrüchte Haselnuss</note>
+          <note>Vegetarisch</note>
+          <price role="employee">1.30</price>
+          <price role="other">0.00</price>
+          <price role="student">0.60</price>
+        </meal>
+        <meal>
+          <name>Penne Rigate</name>
+          <note>Enthält Weizen Gluten</note>
+          <note>Vegan</note>
+          <price role="employee">0.55</price>
+          <price role="other">0.00</price>
+          <price role="student">0.25</price>
+        </meal>
+        <meal>
+          <name>Pfirsichjoghurt</name>
+          <note>Enthält Hafer Gluten</note>
+          <note>Enthält Schalenfrüchte Mandeln</note>
+          <note>Enthält Soja</note>
+          <note>Vegan</note>
+          <price role="employee">1.50</price>
+          <price role="other">0.00</price>
+          <price role="student">0.70</price>
+        </meal>
+        <meal>
+          <name>Reis</name>
+          <note>Vegan</note>
+          <price role="employee">0.45</price>
+          <price role="other">0.00</price>
+          <price role="student">0.20</price>
+        </meal>
+        <meal>
+          <name>Beilagensalat Standard</name>
+          <note>Enthält Eier</note>
+          <note>Enthält Sellerie</note>
+          <note>Enthält Senf</note>
           <note>Vegan</note>
           <price role="employee">1.40</price>
           <price role="other">0.00</price>
           <price role="student">0.65</price>
         </meal>
         <meal>
-          <name>Pommes Wedges</name>
+          <name>Spätzle</name>
+          <note>Enthält Gluten</note>
+          <note>Enthält Weizen Gluten</note>
           <note>Vegan</note>
-          <price role="employee">0.70</price>
+          <price role="employee">2.40</price>
+          <price role="other">0.00</price>
+          <price role="student">1.10</price>
+        </meal>
+      </category>
+      <category name="MG Nord &amp; EG Nord 11.30 - 14.15 Uhr - Vegan/vegetarisch">
+        <meal>
+          <name>Linsen Bolognese, Spätzle</name>
+          <note>Enthält Gluten</note>
+          <note>Enthält Sellerie</note>
+          <note>Enthält Weizen Gluten</note>
+          <note>Vegan</note>
+          <price role="employee">4.25</price>
+          <price role="other">0.00</price>
+          <price role="student">1.95</price>
+        </meal>
+      </category>
+      <category name="EG Süd - 11:30 - 14:30 Uhr - Vegan/vegetarisch">
+        <meal>
+          <name>Linsen Dal, Fladenbrot</name>
+          <note>Enthält Gluten</note>
+          <note>Enthält Sellerie</note>
+          <note>Enthält Sesamsamen</note>
+          <note>Enthält Weizen Gluten</note>
+          <note>Mit Farbstoff</note>
+          <note>Mit Konservierungsstoff</note>
+          <note>Vegan</note>
+          <price role="employee">2.60</price>
+          <price role="other">0.00</price>
+          <price role="student">1.20</price>
+        </meal>
+      </category>
+      <category name="MG Nord 11.30 - 14.30 Uhr - Vegan/vegetarisch">
+        <meal>
+          <name>Salatbuffet in Selbstbedienung, je 100g</name>
+          <note>Enthält Eier</note>
+          <note>Enthält Gerste Gluten</note>
+          <note>Enthält Gluten</note>
+          <note>Enthält Laktose</note>
+          <note>Enthält Milch</note>
+          <note>Enthält Schalenfrüchte (Nüsse)</note>
+          <note>Enthält Schalenfrüchte Kaschunuss</note>
+          <note>Enthält Schalenfrüchte Mandeln</note>
+          <note>Enthält Schalenfrüchte Walnuss</note>
+          <note>Enthält Sellerie</note>
+          <note>Enthält Senf</note>
+          <note>Enthält Sesamsamen</note>
+          <note>Enthält Soja</note>
+          <note>Enthält Weizen Gluten</note>
+          <note>Geschwefelt</note>
+          <note>Mit Antioxidationsmittel</note>
+          <note>Mit Farbstoff</note>
+          <note>Mit Konservierungsstoff</note>
+          <price role="employee">1.00</price>
+          <price role="other">2.99</price>
+          <price role="student">0.79</price>
+        </meal>
+      </category>
+      <category name="Speiseplan">
+        <meal>
+          <name>Tagesrestproduktion</name>
+          <price role="employee">0.80</price>
+          <price role="other">2.80</price>
+          <price role="student">0.60</price>
+        </meal>
+      </category>
+      <category name="EG Süd - 11:30 - 14:30 Uhr - Fleisch">
+        <meal>
+          <name>Weisskohl-Hackfleischpfanne mit Schupfnudeln</name>
+          <note>Enthält Gluten</note>
+          <note>Enthält Weizen Gluten</note>
+          <note>Neuland</note>
+          <note>mit Rind</note>
+          <price role="employee">8.90</price>
+          <price role="other">0.00</price>
+          <price role="student">4.10</price>
+        </meal>
+      </category>
+    </day>
+    <day date="2027-01-07">
+      <category name="MG Nord 14.30 - 18.15 Uhr - Vegan/vegetarisch">
+        <meal>
+          <name>2 Karotten Knusperstick in Sesampanade, Tahini-Mayo</name>
+          <note>Enthält Gluten</note>
+          <note>Enthält Senf</note>
+          <note>Enthält Sesamsamen</note>
+          <note>Enthält Weizen Gluten</note>
+          <note>Mit Farbstoff</note>
+          <note>Mit Konservierungsstoff</note>
+          <note>Vegan</note>
+          <price role="employee">4.55</price>
+          <price role="other">0.00</price>
+          <price role="student">2.10</price>
+        </meal>
+        <meal>
+          <name>Rote Beete Gnocchi mit Pesto</name>
+          <note>Enthält Gluten</note>
+          <note>Enthält Laktose</note>
+          <note>Enthält Milch</note>
+          <note>Enthält Schalenfrüchte Walnuss</note>
+          <note>Enthält Soja</note>
+          <note>Enthält Weizen Gluten</note>
+          <note>Vegetarisch</note>
+          <price role="employee">6.55</price>
+          <price role="other">0.00</price>
+          <price role="student">3.00</price>
+        </meal>
+      </category>
+      <category name="EG Nord 11.30 - 14.30 Uhr - Beilagen">
+        <meal>
+          <name>Apfel- Birnen Grütze</name>
+          <note>Mit Antioxidationsmittel</note>
+          <note>Vegan</note>
+          <price role="employee">1.30</price>
+          <price role="other">0.00</price>
+          <price role="student">0.60</price>
+        </meal>
+        <meal>
+          <name>Basmatireis</name>
+          <note>Vegan</note>
+          <price role="employee">0.65</price>
+          <price role="other">0.00</price>
+          <price role="student">0.30</price>
+        </meal>
+        <meal>
+          <name>Fingermöhren</name>
+          <note>Vegan</note>
+          <price role="employee">1.00</price>
+          <price role="other">0.00</price>
+          <price role="student">0.45</price>
+        </meal>
+        <meal>
+          <name>Kartoffel-Blumenkohlstampf</name>
+          <note>Enthält Soja</note>
+          <note>Vegan</note>
+          <price role="employee">1.30</price>
+          <price role="other">0.00</price>
+          <price role="student">0.60</price>
+        </meal>
+        <meal>
+          <name>Pfirsich Melbapudding</name>
+          <note>Enthält Soja</note>
+          <note>Vegan</note>
+          <price role="employee">1.50</price>
+          <price role="other">0.00</price>
+          <price role="student">0.70</price>
+        </meal>
+        <meal>
+          <name>Pommes Cubes</name>
+          <note>Enthält Gluten</note>
+          <note>Enthält Weizen Gluten</note>
+          <note>Mit Farbstoff</note>
+          <note>Vegan</note>
+          <price role="employee">2.05</price>
+          <price role="other">0.00</price>
+          <price role="student">0.95</price>
+        </meal>
+        <meal>
+          <name>Beilagensalat Standard</name>
+          <note>Enthält Eier</note>
+          <note>Enthält Sellerie</note>
+          <note>Enthält Senf</note>
+          <note>Vegan</note>
+          <price role="employee">1.40</price>
+          <price role="other">0.00</price>
+          <price role="student">0.65</price>
+        </meal>
+        <meal>
+          <name>Schokoladencreme, Dessert Topping</name>
+          <note>Enthält Laktose</note>
+          <note>Enthält Milch</note>
+          <note>Enthält Schalenfrüchte Haselnuss</note>
+          <note>Vegetarisch</note>
+          <price role="employee">1.10</price>
+          <price role="other">0.00</price>
+          <price role="student">0.50</price>
+        </meal>
+      </category>
+      <category name="EG Süd - 11:30 - 14:30 Uhr - Vegan/vegetarisch">
+        <meal>
+          <name>Erbseneintopf, Kaiserbrötchen</name>
+          <note>Enthält Gluten</note>
+          <note>Enthält Sellerie</note>
+          <note>Enthält Senf</note>
+          <note>Mit Farbstoff</note>
+          <note>Vegan</note>
+          <price role="employee">2.30</price>
+          <price role="other">0.00</price>
+          <price role="student">1.05</price>
+        </meal>
+        <meal>
+          <name>Rote Beete Gnocchi mit Pesto</name>
+          <note>Enthält Gluten</note>
+          <note>Enthält Laktose</note>
+          <note>Enthält Milch</note>
+          <note>Enthält Schalenfrüchte Walnuss</note>
+          <note>Enthält Soja</note>
+          <note>Enthält Weizen Gluten</note>
+          <note>Vegetarisch</note>
+          <price role="employee">7.85</price>
+          <price role="other">0.00</price>
+          <price role="student">3.60</price>
+        </meal>
+      </category>
+      <category name="MG Nord 11.30 - 14.30 Uhr - Vegan/vegetarisch">
+        <meal>
+          <name>Salatbuffet in Selbstbedienung, je 100g</name>
+          <note>Enthält Eier</note>
+          <note>Enthält Gerste Gluten</note>
+          <note>Enthält Gluten</note>
+          <note>Enthält Laktose</note>
+          <note>Enthält Milch</note>
+          <note>Enthält Schalenfrüchte (Nüsse)</note>
+          <note>Enthält Schalenfrüchte Kaschunuss</note>
+          <note>Enthält Schalenfrüchte Mandeln</note>
+          <note>Enthält Schalenfrüchte Walnuss</note>
+          <note>Enthält Sellerie</note>
+          <note>Enthält Senf</note>
+          <note>Enthält Sesamsamen</note>
+          <note>Enthält Soja</note>
+          <note>Enthält Weizen Gluten</note>
+          <note>Geschwefelt</note>
+          <note>Mit Antioxidationsmittel</note>
+          <note>Mit Farbstoff</note>
+          <note>Mit Konservierungsstoff</note>
+          <price role="employee">1.00</price>
+          <price role="other">2.99</price>
+          <price role="student">0.79</price>
+        </meal>
+      </category>
+      <category name="Speiseplan">
+        <meal>
+          <name>Tagesrestproduktion</name>
+          <price role="employee">0.80</price>
+          <price role="other">2.80</price>
+          <price role="student">0.60</price>
+        </meal>
+      </category>
+    </day>
+    <day date="2027-01-08">
+      <category name="MG Nord 14.30 - 18.15 Uhr - Fisch">
+        <meal>
+          <name>Alaska Polardorschfilet, Blattspinatsauce</name>
+          <note>Enthält Fisch</note>
+          <note>Enthält Gluten</note>
+          <note>Enthält Laktose</note>
+          <note>Enthält Milch</note>
+          <note>mit Fisch</note>
+          <price role="employee">6.40</price>
+          <price role="other">0.00</price>
+          <price role="student">2.95</price>
+        </meal>
+      </category>
+      <category name="EG Nord 11.30 - 14.30 Uhr - Beilagen">
+        <meal>
+          <name>Beerengrütze</name>
+          <note>Enthält Schalenfrüchte Haselnuss</note>
+          <note>Vegan</note>
+          <price role="employee">1.50</price>
+          <price role="other">0.00</price>
+          <price role="student">0.70</price>
+        </meal>
+        <meal>
+          <name>Broccoli</name>
+          <note>Vegan</note>
+          <price role="employee">1.40</price>
+          <price role="other">0.00</price>
+          <price role="student">0.65</price>
+        </meal>
+        <meal>
+          <name>CousCous</name>
+          <note>Enthält Gluten</note>
+          <note>Enthält Weizen Gluten</note>
+          <note>Vegan</note>
+          <price role="employee">0.65</price>
+          <price role="other">0.00</price>
+          <price role="student">0.30</price>
+        </meal>
+        <meal>
+          <name>Kokosmilchreis</name>
+          <note>Enthält Soja</note>
+          <note>Vegan</note>
+          <price role="employee">1.30</price>
+          <price role="other">0.00</price>
+          <price role="student">0.60</price>
+        </meal>
+        <meal>
+          <name>Mandarinenjoghurt</name>
+          <note>Enthält Hafer Gluten</note>
+          <note>Enthält Schalenfrüchte Mandeln</note>
+          <note>Enthält Soja</note>
+          <price role="employee">1.50</price>
+          <price role="other">0.00</price>
+          <price role="student">0.70</price>
+        </meal>
+        <meal>
+          <name>Pommes frites</name>
+          <note>Vegan</note>
+          <price role="employee">0.85</price>
           <price role="other">0.00</price>
           <price role="student">0.40</price>
         </meal>
@@ -202,35 +662,88 @@
           <price role="other">0.00</price>
           <price role="student">0.65</price>
         </meal>
-      </category>
-      <category name="EG Nord 11.30 - 14.30 Uhr - Fisch">
         <meal>
-          <name>Seelachs im Sesammantel, Curry-Mayo</name>
+          <name>Salzkartoffeln</name>
+          <note>Vegan</note>
+          <price role="employee">0.85</price>
+          <price role="other">0.00</price>
+          <price role="student">0.40</price>
+        </meal>
+      </category>
+      <category name="MG Nord 11.30 - 14.30 Uhr - Vegan/vegetarisch">
+        <meal>
+          <name>Salatbuffet in Selbstbedienung, je 100g</name>
           <note>Enthält Eier</note>
-          <note>Enthält Fisch</note>
+          <note>Enthält Gerste Gluten</note>
           <note>Enthält Gluten</note>
+          <note>Enthält Laktose</note>
+          <note>Enthält Milch</note>
+          <note>Enthält Schalenfrüchte (Nüsse)</note>
+          <note>Enthält Schalenfrüchte Kaschunuss</note>
+          <note>Enthält Schalenfrüchte Mandeln</note>
+          <note>Enthält Schalenfrüchte Walnuss</note>
+          <note>Enthält Sellerie</note>
+          <note>Enthält Senf</note>
+          <note>Enthält Sesamsamen</note>
+          <note>Enthält Soja</note>
+          <note>Enthält Weizen Gluten</note>
+          <note>Geschwefelt</note>
+          <note>Mit Antioxidationsmittel</note>
+          <note>Mit Farbstoff</note>
+          <note>Mit Konservierungsstoff</note>
+          <price role="employee">1.00</price>
+          <price role="other">2.99</price>
+          <price role="student">0.79</price>
+        </meal>
+      </category>
+      <category name="EG Süd - 11:30 - 14:30 Uhr - Vegan/vegetarisch">
+        <meal>
+          <name>Schnitzel, Pommes frites, Dessert, Pilzrahmsauce</name>
+          <note>Enthält Gelatine</note>
+          <note>Enthält Gluten</note>
+          <note>Enthält Hafer Gluten</note>
           <note>Enthält Laktose</note>
           <note>Enthält Milch</note>
           <note>Enthält Senf</note>
           <note>Enthält Soja</note>
-          <note>Mit Antioxidationsmittel</note>
-          <note>Mit Konservierungsstoff</note>
-          <note>Mit Süßstoff</note>
-          <note>mit Fisch</note>
-          <price role="employee">4.20</price>
+          <note>Enthält Weizen Gluten</note>
+          <note>Mit Farbstoff</note>
+          <note>Vegan</note>
+          <price role="employee">7.20</price>
           <price role="other">0.00</price>
-          <price role="student">2.45</price>
+          <price role="student">3.30</price>
+        </meal>
+        <meal>
+          <name>Waldpilzcremesuppe, Kaiserbrötchen</name>
+          <note>Enthält Gluten</note>
+          <note>Enthält Laktose</note>
+          <note>Enthält Milch</note>
+          <note>Vegetarisch</note>
+          <price role="employee">3.15</price>
+          <price role="other">0.00</price>
+          <price role="student">1.45</price>
         </meal>
       </category>
-      <category name="EG Nord 11.30 - 14.30 Uhr - Aktion">
+      <category name="MG Nord 14.30 - 18.15 Uhr - Vegan/vegetarisch">
         <meal>
-          <name>Kichererbsen Tikka Masala, Pommes frites</name>
+          <name>Schnitzel, Pilzrahmsauce</name>
+          <note>Enthält Gluten</note>
+          <note>Enthält Senf</note>
+          <note>Enthält Soja</note>
+          <note>Enthält Weizen Gluten</note>
           <note>Mit Farbstoff</note>
-          <note>Mit Konservierungsstoff</note>
           <note>Vegan</note>
-          <price role="employee">6.10</price>
+          <price role="employee">4.25</price>
           <price role="other">0.00</price>
-          <price role="student">3.75</price>
+          <price role="student">1.95</price>
+        </meal>
+      </category>
+      <category name="Speiseplan">
+        <meal>
+          <name>Tagesrestproduktion</name>
+          <price role="employee">0.80</price>
+          <price role="other">2.80</price>
+          <price role="student">0.60</price>
         </meal>
       </category>
     </day>
